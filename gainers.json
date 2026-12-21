@@ -4,107 +4,114 @@
   {
    "t": "DOGZ",
    "n": "Dogness (International) Corporation",
-   "pct": 142.83,
-   "price": "$1.10",
+   "pct": 127.37,
+   "price": "$1.03",
    "vol": "139.06M"
   },
   {
    "t": "CSBR",
    "n": "Champions Oncology, Inc.",
-   "pct": 120.15,
-   "price": "$14.86",
+   "pct": 125.49,
+   "price": "$15.22",
    "vol": "25.15M"
-  },
-  {
-   "t": "AMOD",
-   "n": "Alpha Modus Holdings, Inc.",
-   "pct": 77.99,
-   "price": "$0.10",
-   "vol": "801.11M"
   },
   {
    "t": "MYND",
    "n": "Mynd.ai, Inc.",
-   "pct": 75.3,
-   "price": "$1.35",
+   "pct": 79.2,
+   "price": "$1.38",
    "vol": "93.73M"
   },
   {
    "t": "VRAX",
    "n": "Virax Biolabs Group Limited",
-   "pct": 63.89,
-   "price": "$0.56",
+   "pct": 76.84,
+   "price": "$0.60",
    "vol": "11.96M"
   },
   {
-   "t": "CSAI",
-   "n": "Cloudastructure, Inc.",
-   "pct": 53.12,
-   "price": "$1.53",
-   "vol": "20.85M"
-  },
-  {
-   "t": "FLD",
-   "n": "Fold Holdings, Inc.",
-   "pct": 52.17,
-   "price": "$0.23",
-   "vol": "72.21M"
+   "t": "AMOD",
+   "n": "Alpha Modus Holdings, Inc.",
+   "pct": 75.74,
+   "price": "$0.10",
+   "vol": "801.11M"
   },
   {
    "t": "EUDA",
    "n": "EUDA Health Holdings Limited",
-   "pct": 47.83,
-   "price": "$5.78",
+   "pct": 54.54,
+   "price": "$6.04",
    "vol": "1.76M"
+  },
+  {
+   "t": "CSAI",
+   "n": "Cloudastructure, Inc.",
+   "pct": 49.62,
+   "price": "$1.50",
+   "vol": "20.85M"
   },
   {
    "t": "ATPC",
    "n": "Agape ATP Corporation",
-   "pct": 40.08,
-   "price": "$1.70",
+   "pct": 39.74,
+   "price": "$1.69",
    "vol": "18.15M"
   },
   {
    "t": "JAGX",
    "n": "Jaguar Health, Inc.",
-   "pct": 37.22,
-   "price": "$7.36",
+   "pct": 35.82,
+   "price": "$7.28",
    "vol": "2.95M"
   },
   {
    "t": "MODD",
    "n": "Modular Medical, Inc.",
-   "pct": 32.89,
-   "price": "$0.97",
+   "pct": 34.66,
+   "price": "$0.98",
    "vol": "584K"
   },
   {
    "t": "CARS",
    "n": "Cars.com Inc.",
-   "pct": 32.27,
+   "pct": 32.31,
    "price": "$16.97",
    "vol": "5.65M"
   },
   {
-   "t": "INVZ",
-   "n": "Innoviz Technologies Ltd.",
-   "pct": 31.59,
-   "price": "$2.52",
-   "vol": "565K"
-  },
-  {
    "t": "JAGU",
    "n": "Jaguar Uranium Corp.",
-   "pct": 30.75,
+   "pct": 31.89,
    "price": "$0.53",
    "vol": "1.10M"
   },
   {
    "t": "KITT",
    "n": "Nauticus Robotics, Inc.",
-   "pct": 29.93,
+   "pct": 30.64,
    "price": "$0.93",
    "vol": "1.29M"
+  },
+  {
+   "t": "INVZ",
+   "n": "Innoviz Technologies Ltd.",
+   "pct": 29.75,
+   "price": "$2.48",
+   "vol": "565K"
+  },
+  {
+   "t": "DXLG",
+   "n": "Destination XL Group, Inc.",
+   "pct": 29.73,
+   "price": "$0.52",
+   "vol": "46.50M"
+  },
+  {
+   "t": "XRX",
+   "n": "Xerox Holdings Corporation",
+   "pct": 28.97,
+   "price": "$0.97",
+   "vol": "8.78M"
   },
   {
    "t": "AGIG",
@@ -114,46 +121,25 @@
    "vol": "275K"
   },
   {
+   "t": "SANA",
+   "n": "Sana Biotechnology, Inc.",
+   "pct": 28.54,
+   "price": "$2.91",
+   "vol": "6.99M"
+  },
+  {
    "t": "OXBR",
    "n": "Oxbridge Re Holdings Limited",
-   "pct": 28.49,
+   "pct": 28.44,
    "price": "$0.52",
    "vol": "3.60M"
   },
   {
-   "t": "DXLG",
-   "n": "Destination XL Group, Inc.",
-   "pct": 28.45,
-   "price": "$0.52",
-   "vol": "46.50M"
-  },
-  {
-   "t": "TROO",
-   "n": "TROOPS, Inc.",
-   "pct": 27.9,
-   "price": "$0.74",
-   "vol": "41.81M"
-  },
-  {
    "t": "IPDN",
    "n": "Professional Diversity Network, Inc.",
-   "pct": 26.42,
-   "price": "$1.13",
-   "vol": "11.75M"
-  },
-  {
-   "t": "SANA",
-   "n": "Sana Biotechnology, Inc.",
-   "pct": 26.33,
-   "price": "$2.86",
-   "vol": "5.31M"
-  },
-  {
-   "t": "SKIL",
-   "n": "Skillsoft Corp.",
-   "pct": 25.47,
-   "price": "$6.04",
-   "vol": "1.02M"
+   "pct": 27.98,
+   "price": "$1.14",
+   "vol": "12.43M"
   },
   {
    "t": "BUUU",
@@ -163,18 +149,25 @@
    "vol": "498K"
   },
   {
-   "t": "XRX",
-   "n": "Xerox Holdings Corporation",
-   "pct": 23.78,
-   "price": "$0.93",
-   "vol": "8.78M"
+   "t": "SKIL",
+   "n": "Skillsoft Corp.",
+   "pct": 23.0,
+   "price": "$5.83",
+   "vol": "1.05M"
   },
   {
-   "t": "BOLD",
-   "n": "Boundless Bio, Inc.",
-   "pct": 22.0,
-   "price": "$0.50",
-   "vol": "34.23M"
+   "t": "CHGG",
+   "n": "Chegg, Inc.",
+   "pct": 22.36,
+   "price": "$0.58",
+   "vol": "746K"
+  },
+  {
+   "t": "SDOT",
+   "n": "Sadot Group Inc.",
+   "pct": 21.0,
+   "price": "$1.38",
+   "vol": "25.52M"
   },
   {
    "t": "ZVIA",
@@ -184,18 +177,18 @@
    "vol": "762K"
   },
   {
-   "t": "SDOT",
-   "n": "Sadot Group Inc.",
-   "pct": 19.74,
-   "price": "$1.37",
-   "vol": "23.94M"
+   "t": "CLDI",
+   "n": "Calidi Biotherapeutics, Inc.",
+   "pct": 18.95,
+   "price": "$1.13",
+   "vol": "42.70M"
   },
   {
-   "t": "MOBX",
-   "n": "Mobix Labs, Inc.",
-   "pct": 18.77,
-   "price": "$1.84",
-   "vol": "10.26M"
+   "t": "KNOP",
+   "n": "KNOT Offshore Partners LP",
+   "pct": 18.8,
+   "price": "$11.88",
+   "vol": "530K"
   },
   {
    "t": "ALT",
@@ -233,25 +226,39 @@
    "vol": "578K"
   },
   {
+   "t": "OPTT",
+   "n": "Ocean Power Technologies, Inc.",
+   "pct": 14.62,
+   "price": "$0.22",
+   "vol": "28.21M"
+  },
+  {
+   "t": "MOBX",
+   "n": "Mobix Labs, Inc.",
+   "pct": 14.52,
+   "price": "$1.78",
+   "vol": "11.03M"
+  },
+  {
    "t": "ASTS",
    "n": "AST SpaceMobile, Inc.",
-   "pct": 14.31,
-   "price": "$32.15",
-   "vol": "14.77M"
+   "pct": 13.73,
+   "price": "$31.98",
+   "vol": "39.35M"
   },
   {
-   "t": "CLDI",
-   "n": "Calidi Biotherapeutics, Inc.",
-   "pct": 12.79,
-   "price": "$1.12",
-   "vol": "39.57M"
+   "t": "TROO",
+   "n": "TROOPS, Inc.",
+   "pct": 12.22,
+   "price": "$0.65",
+   "vol": "45.94M"
   },
   {
-   "t": "NTHI",
-   "n": "NeOnc Technologies Holdings, Inc.",
-   "pct": 11.76,
-   "price": "$3.61",
-   "vol": "789K"
+   "t": "FLD",
+   "n": "Fold Holdings, Inc.",
+   "pct": 12.06,
+   "price": "$0.17",
+   "vol": "85.53M"
   },
   {
    "t": "VBIO",
@@ -259,13 +266,6 @@
    "pct": 11.44,
    "price": "$1.90",
    "vol": "8.24M"
-  },
-  {
-   "t": "OPTT",
-   "n": "Ocean Power Technologies, Inc.",
-   "pct": 10.11,
-   "price": "$0.23",
-   "vol": "26.61M"
   }
  ]
 }
