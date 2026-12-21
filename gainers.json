@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-21",
+ "gainers": [
+  {
+   "t": "CSBR",
+   "n": "Champions Oncology, Inc.",
+   "pct": 137.04,
+   "price": "$16.00",
+   "vol": "23.49M"
+  },
+  {
+   "t": "DOGZ",
+   "n": "Dogness (International) Corporation",
+   "pct": 120.73,
+   "price": "$1.00",
+   "vol": "102.91M"
+  },
+  {
+   "t": "MYND",
+   "n": "Mynd.ai, Inc.",
+   "pct": 76.6,
+   "price": "$1.36",
+   "vol": "91.57M"
+  },
+  {
+   "t": "AMOD",
+   "n": "Alpha Modus Holdings, Inc.",
+   "pct": 56.5,
+   "price": "$0.09",
+   "vol": "734.15M"
+  },
+  {
+   "t": "EUDA",
+   "n": "EUDA Health Holdings Limited",
+   "pct": 56.01,
+   "price": "$6.10",
+   "vol": "1.70M"
+  },
+  {
+   "t": "FLD",
+   "n": "Fold Holdings, Inc.",
+   "pct": 52.17,
+   "price": "$0.23",
+   "vol": "72.21M"
+  },
+  {
+   "t": "CSAI",
+   "n": "Cloudastructure, Inc.",
+   "pct": 50.12,
+   "price": "$1.50",
+   "vol": "14.43M"
+  },
+  {
+   "t": "IPDN",
+   "n": "Professional Diversity Network, Inc.",
+   "pct": 44.96,
+   "price": "$1.29",
+   "vol": "8.76M"
+  },
+  {
+   "t": "SDOT",
+   "n": "Sadot Group Inc.",
+   "pct": 43.86,
+   "price": "$1.64",
+   "vol": "19.75M"
+  },
+  {
+   "t": "ATPC",
+   "n": "Agape ATP Corporation",
+   "pct": 41.32,
+   "price": "$1.71",
+   "vol": "17.46M"
+  },
+  {
+   "t": "OXBR",
+   "n": "Oxbridge Re Holdings Limited",
+   "pct": 38.41,
+   "price": "$0.56",
+   "vol": "272K"
+  },
+  {
+   "t": "MODD",
+   "n": "Modular Medical, Inc.",
+   "pct": 32.89,
+   "price": "$0.97",
+   "vol": "347K"
+  },
+  {
+   "t": "CARS",
+   "n": "Cars.com Inc.",
+   "pct": 32.46,
+   "price": "$17.00",
+   "vol": "5.07M"
+  },
+  {
+   "t": "INVZ",
+   "n": "Innoviz Technologies Ltd.",
+   "pct": 30.55,
+   "price": "$2.50",
+   "vol": "467K"
+  },
+  {
+   "t": "JAGU",
+   "n": "Jaguar Uranium Corp.",
+   "pct": 29.48,
+   "price": "$0.53",
+   "vol": "1.08M"
+  },
+  {
+   "t": "KITT",
+   "n": "Nauticus Robotics, Inc.",
+   "pct": 28.25,
+   "price": "$0.91",
+   "vol": "1.03M"
+  },
+  {
+   "t": "TROO",
+   "n": "TROOPS, Inc.",
+   "pct": 27.9,
+   "price": "$0.74",
+   "vol": "41.81M"
+  },
+  {
+   "t": "JAGX",
+   "n": "Jaguar Health, Inc.",
+   "pct": 27.44,
+   "price": "$6.83",
+   "vol": "2.14M"
+  },
+  {
+   "t": "VRAX",
+   "n": "Virax Biolabs Group Limited",
+   "pct": 27.14,
+   "price": "$0.43",
+   "vol": "559K"
+  },
+  {
+   "t": "SKIL",
+   "n": "Skillsoft Corp.",
+   "pct": 26.95,
+   "price": "$6.03",
+   "vol": "1.01M"
+  },
+  {
+   "t": "ZVIA",
+   "n": "Zevia PBC",
+   "pct": 24.27,
+   "price": "$1.04",
+   "vol": "601K"
+  },
+  {
+   "t": "CLDI",
+   "n": "Calidi Biotherapeutics, Inc.",
+   "pct": 23.16,
+   "price": "$1.17",
+   "vol": "39.57M"
+  },
+  {
+   "t": "BOLD",
+   "n": "Boundless Bio, Inc.",
+   "pct": 22.0,
+   "price": "$0.50",
+   "vol": "34.23M"
+  },
+  {
+   "t": "SMX",
+   "n": "SMX (Security Matters) Public Limited Company",
+   "pct": 21.2,
+   "price": "$3.43",
+   "vol": "332K"
+  },
+  {
+   "t": "DXLG",
+   "n": "Destination XL Group, Inc.",
+   "pct": 19.52,
+   "price": "$0.49",
+   "vol": "46.50M"
+  },
+  {
+   "t": "VBIO",
+   "n": "Valion Bio, Inc.",
+   "pct": 18.77,
+   "price": "$2.03",
+   "vol": "8.24M"
+  },
+  {
+   "t": "QXL",
+   "n": "Quantum X Labs Inc.",
+   "pct": 18.37,
+   "price": "$3.35",
+   "vol": "578K"
+  },
+  {
+   "t": "NRXP",
+   "n": "NRx Pharmaceuticals, Inc.",
+   "pct": 17.67,
+   "price": "$2.53",
+   "vol": "600K"
+  },
+  {
+   "t": "ALT",
+   "n": "Altimmune, Inc.",
+   "pct": 16.73,
+   "price": "$1.64",
+   "vol": "2.03M"
+  },
+  {
+   "t": "ASTS",
+   "n": "AST SpaceMobile, Inc.",
+   "pct": 16.68,
+   "price": "$32.81",
+   "vol": "14.77M"
+  },
+  {
+   "t": "OPTT",
+   "n": "Ocean Power Technologies, Inc.",
+   "pct": 16.46,
+   "price": "$0.23",
+   "vol": "26.61M"
+  },
+  {
+   "t": "MOBX",
+   "n": "Mobix Labs, Inc.",
+   "pct": 15.86,
+   "price": "$1.79",
+   "vol": "8.98M"
+  },
+  {
+   "t": "SANA",
+   "n": "Sana Biotechnology, Inc.",
+   "pct": 15.71,
+   "price": "$2.62",
+   "vol": "2.22M"
+  },
+  {
+   "t": "PETS",
+   "n": "PetMed Express, Inc.",
+   "pct": 15.3,
+   "price": "$1.01",
+   "vol": "2.57M"
+  },
+  {
+   "t": "NTHI",
+   "n": "NeOnc Technologies Holdings, Inc.",
+   "pct": 11.76,
+   "price": "$3.61",
+   "vol": "789K"
+  }
+ ]
+}
