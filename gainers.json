@@ -2,214 +2,186 @@
  "date": "2026-12-21",
  "gainers": [
   {
-   "t": "DOGZ",
-   "n": "Dogness (International) Corporation",
-   "pct": 142.83,
-   "price": "$1.10",
-   "vol": "139.06M"
-  },
-  {
    "t": "CSBR",
    "n": "Champions Oncology, Inc.",
-   "pct": 120.15,
-   "price": "$14.86",
-   "vol": "25.15M"
+   "pct": 128.89,
+   "price": "$15.45",
+   "vol": "25.83M"
   },
   {
-   "t": "AMOD",
-   "n": "Alpha Modus Holdings, Inc.",
-   "pct": 77.99,
-   "price": "$0.10",
-   "vol": "801.11M"
+   "t": "DOGZ",
+   "n": "Dogness (International) Corporation",
+   "pct": 119.65,
+   "price": "$1.00",
+   "vol": "149.29M"
   },
   {
    "t": "MYND",
    "n": "Mynd.ai, Inc.",
    "pct": 75.3,
    "price": "$1.35",
-   "vol": "93.73M"
+   "vol": "94.46M"
+  },
+  {
+   "t": "AMOD",
+   "n": "Alpha Modus Holdings, Inc.",
+   "pct": 70.19,
+   "price": "$0.10",
+   "vol": "823.01M"
   },
   {
    "t": "VRAX",
    "n": "Virax Biolabs Group Limited",
-   "pct": 63.89,
-   "price": "$0.56",
-   "vol": "11.96M"
+   "pct": 54.04,
+   "price": "$0.52",
+   "vol": "37.15M"
   },
   {
    "t": "CSAI",
    "n": "Cloudastructure, Inc.",
-   "pct": 53.12,
-   "price": "$1.53",
-   "vol": "20.85M"
+   "pct": 48.12,
+   "price": "$1.48",
+   "vol": "22.20M"
   },
   {
    "t": "EUDA",
    "n": "EUDA Health Holdings Limited",
-   "pct": 47.83,
-   "price": "$5.78",
-   "vol": "1.76M"
+   "pct": 47.06,
+   "price": "$5.75",
+   "vol": "1.80M"
   },
   {
-   "t": "ATPC",
-   "n": "Agape ATP Corporation",
-   "pct": 40.08,
-   "price": "$1.70",
-   "vol": "18.15M"
-  },
-  {
-   "t": "JAGX",
-   "n": "Jaguar Health, Inc.",
-   "pct": 37.22,
-   "price": "$7.36",
-   "vol": "2.95M"
-  },
-  {
-   "t": "XRX",
-   "n": "Xerox Holdings Corporation",
-   "pct": 34.0,
-   "price": "$1.00",
-   "vol": "21.38M"
-  },
-  {
-   "t": "DXLG",
-   "n": "Destination XL Group, Inc.",
-   "pct": 33.39,
-   "price": "$0.53",
-   "vol": "46.50M"
-  },
-  {
-   "t": "MODD",
-   "n": "Modular Medical, Inc.",
-   "pct": 32.89,
-   "price": "$0.97",
-   "vol": "584K"
-  },
-  {
-   "t": "CARS",
-   "n": "Cars.com Inc.",
-   "pct": 32.27,
-   "price": "$16.97",
-   "vol": "5.65M"
-  },
-  {
-   "t": "INVZ",
-   "n": "Innoviz Technologies Ltd.",
-   "pct": 31.59,
-   "price": "$2.52",
-   "vol": "565K"
-  },
-  {
-   "t": "JAGU",
-   "n": "Jaguar Uranium Corp.",
-   "pct": 30.75,
-   "price": "$0.53",
-   "vol": "1.10M"
-  },
-  {
-   "t": "SANA",
-   "n": "Sana Biotechnology, Inc.",
-   "pct": 30.0,
-   "price": "$2.94",
-   "vol": "7.59M"
+   "t": "IPDN",
+   "n": "Professional Diversity Network, Inc.",
+   "pct": 42.02,
+   "price": "$1.09",
+   "vol": "12.56M"
   },
   {
    "t": "KITT",
    "n": "Nauticus Robotics, Inc.",
-   "pct": 29.93,
-   "price": "$0.93",
-   "vol": "1.29M"
+   "pct": 41.87,
+   "price": "$1.01",
+   "vol": "4.27M"
   },
   {
-   "t": "AGIG",
-   "n": "Abundia Global Impact Group Inc.",
-   "pct": 28.79,
-   "price": "$0.68",
-   "vol": "275K"
+   "t": "JAGX",
+   "n": "Jaguar Health, Inc.",
+   "pct": 36.38,
+   "price": "$7.31",
+   "vol": "2.99M"
+  },
+  {
+   "t": "ATPC",
+   "n": "Agape ATP Corporation",
+   "pct": 35.54,
+   "price": "$1.64",
+   "vol": "18.36M"
+  },
+  {
+   "t": "DXLG",
+   "n": "Destination XL Group, Inc.",
+   "pct": 34.01,
+   "price": "$0.54",
+   "vol": "50.64M"
+  },
+  {
+   "t": "INVZ",
+   "n": "Innoviz Technologies Ltd.",
+   "pct": 33.43,
+   "price": "$2.56",
+   "vol": "565K"
+  },
+  {
+   "t": "SANA",
+   "n": "Sana Biotechnology, Inc.",
+   "pct": 33.41,
+   "price": "$3.02",
+   "vol": "9.10M"
+  },
+  {
+   "t": "JAGU",
+   "n": "Jaguar Uranium Corp.",
+   "pct": 33.17,
+   "price": "$0.54",
+   "vol": "1.14M"
+  },
+  {
+   "t": "XRX",
+   "n": "Xerox Holdings Corporation",
+   "pct": 32.85,
+   "price": "$1.00",
+   "vol": "21.38M"
   },
   {
    "t": "OXBR",
    "n": "Oxbridge Re Holdings Limited",
-   "pct": 28.49,
-   "price": "$0.52",
-   "vol": "3.60M"
+   "pct": 32.56,
+   "price": "$0.53",
+   "vol": "3.92M"
+  },
+  {
+   "t": "CARS",
+   "n": "Cars.com Inc.",
+   "pct": 32.03,
+   "price": "$16.94",
+   "vol": "6.20M"
+  },
+  {
+   "t": "MODD",
+   "n": "Modular Medical, Inc.",
+   "pct": 31.01,
+   "price": "$0.96",
+   "vol": "584K"
   },
   {
    "t": "XHLD",
    "n": "TEN Holdings, Inc.",
-   "pct": 26.7,
-   "price": "$2.23",
+   "pct": 24.43,
+   "price": "$2.19",
    "vol": "1.38M"
   },
   {
    "t": "BUUU",
    "n": "BUUU Group Limited",
-   "pct": 26.0,
-   "price": "$3.29",
+   "pct": 24.1,
+   "price": "$3.27",
    "vol": "536K"
-  },
-  {
-   "t": "SKIL",
-   "n": "Skillsoft Corp.",
-   "pct": 23.0,
-   "price": "$5.83",
-   "vol": "1.06M"
-  },
-  {
-   "t": "CHGG",
-   "n": "Chegg, Inc.",
-   "pct": 22.36,
-   "price": "$0.58",
-   "vol": "746K"
   },
   {
    "t": "SDOT",
    "n": "Sadot Group Inc.",
-   "pct": 22.0,
-   "price": "$1.40",
+   "pct": 23.25,
+   "price": "$1.41",
    "vol": "25.70M"
   },
   {
-   "t": "IPDN",
-   "n": "Professional Diversity Network, Inc.",
-   "pct": 21.0,
-   "price": "$1.07",
-   "vol": "12.56M"
+   "t": "AGIG",
+   "n": "Abundia Global Impact Group Inc.",
+   "pct": 23.24,
+   "price": "$0.64",
+   "vol": "275K"
   },
   {
-   "t": "QXL",
-   "n": "Quantum X Labs Inc.",
-   "pct": 20.0,
-   "price": "$3.40",
-   "vol": "883K"
+   "t": "SKIL",
+   "n": "Skillsoft Corp.",
+   "pct": 21.21,
+   "price": "$5.83",
+   "vol": "1.06M"
   },
   {
-   "t": "ZVIA",
-   "n": "Zevia PBC",
-   "pct": 19.75,
-   "price": "$0.97",
-   "vol": "762K"
-  },
-  {
-   "t": "CLDI",
-   "n": "Calidi Biotherapeutics, Inc.",
-   "pct": 18.9,
-   "price": "$1.13",
-   "vol": "15.92M"
+   "t": "NRXP",
+   "n": "NRx Pharmaceuticals, Inc.",
+   "pct": 20.47,
+   "price": "$2.59",
+   "vol": "600K"
   },
   {
    "t": "KNOP",
    "n": "KNOT Offshore Partners LP",
-   "pct": 18.8,
+   "pct": 18.65,
    "price": "$11.87",
    "vol": "436K"
-  },
-  {
-   "t": "ALT",
-   "n": "Altimmune, Inc.",
-   "pct": 17.44,
-   "price": "$1.65",
-   "vol": "2.03M"
   },
   {
    "t": "SMX",
@@ -219,11 +191,11 @@
    "vol": "331K"
   },
   {
-   "t": "NRXP",
-   "n": "NRx Pharmaceuticals, Inc.",
-   "pct": 17.21,
-   "price": "$2.52",
-   "vol": "600K"
+   "t": "ASTS",
+   "n": "AST SpaceMobile, Inc.",
+   "pct": 17.11,
+   "price": "$32.93",
+   "vol": "39.35M"
   },
   {
    "t": "PETS",
@@ -231,6 +203,27 @@
    "pct": 17.01,
    "price": "$1.03",
    "vol": "2.57M"
+  },
+  {
+   "t": "ZVIA",
+   "n": "Zevia PBC",
+   "pct": 16.53,
+   "price": "$0.94",
+   "vol": "762K"
+  },
+  {
+   "t": "CLDI",
+   "n": "Calidi Biotherapeutics, Inc.",
+   "pct": 15.81,
+   "price": "$1.15",
+   "vol": "15.92M"
+  },
+  {
+   "t": "QXL",
+   "n": "Quantum X Labs Inc.",
+   "pct": 15.55,
+   "price": "$3.27",
+   "vol": "883K"
   },
   {
    "t": "OPTT",
@@ -242,16 +235,9 @@
   {
    "t": "MOBX",
    "n": "Mobix Labs, Inc.",
-   "pct": 14.52,
-   "price": "$1.78",
+   "pct": 14.56,
+   "price": "$1.77",
    "vol": "11.03M"
-  },
-  {
-   "t": "ASTS",
-   "n": "AST SpaceMobile, Inc.",
-   "pct": 13.73,
-   "price": "$31.98",
-   "vol": "39.35M"
   },
   {
    "t": "TROO",
@@ -259,6 +245,20 @@
    "pct": 12.22,
    "price": "$0.65",
    "vol": "45.94M"
+  },
+  {
+   "t": "ALT",
+   "n": "Altimmune, Inc.",
+   "pct": 12.1,
+   "price": "$1.58",
+   "vol": "2.03M"
+  },
+  {
+   "t": "CHGG",
+   "n": "Chegg, Inc.",
+   "pct": 12.08,
+   "price": "$0.60",
+   "vol": "746K"
   },
   {
    "t": "FLD",
@@ -270,8 +270,8 @@
   {
    "t": "VBIO",
    "n": "Valion Bio, Inc.",
-   "pct": 11.44,
-   "price": "$1.90",
+   "pct": 12.02,
+   "price": "$1.91",
    "vol": "8.24M"
   }
  ]
