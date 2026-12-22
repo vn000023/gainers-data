@@ -100,6 +100,13 @@
    "vol": "13.66M"
   },
   {
+   "t": "SKIL",
+   "n": "Skillsoft Corp.",
+   "pct": 26.71,
+   "price": "$6.67",
+   "vol": "643K"
+  },
+  {
    "t": "OPTU",
    "n": "Optimum Communications, Inc.",
    "pct": 25.84,
@@ -121,39 +128,39 @@
    "vol": "7.32M"
   },
   {
-   "t": "VIVK",
-   "n": "Vivakor, Inc.",
-   "pct": 21.48,
-   "price": "$0.84",
-   "vol": "523K"
+   "t": "BDRX",
+   "n": "Biodexa Pharmaceuticals Plc",
+   "pct": 21.03,
+   "price": "$2.82",
+   "vol": "412K"
   },
   {
-   "t": "RENT",
-   "n": "Rent the Runway, Inc.",
-   "pct": 18.45,
-   "price": "$1.38",
-   "vol": "277K"
+   "t": "VIVK",
+   "n": "Vivakor, Inc.",
+   "pct": 20.62,
+   "price": "$0.83",
+   "vol": "523K"
   },
   {
    "t": "FLO",
    "n": "Flowers Foods, Inc.",
-   "pct": 18.42,
-   "price": "$5.40",
+   "pct": 18.75,
+   "price": "$5.42",
    "vol": "863K"
   },
   {
    "t": "UAMY",
    "n": "United States Antimony Corporation",
-   "pct": 17.89,
-   "price": "$2.57",
+   "pct": 17.43,
+   "price": "$2.56",
    "vol": "11.76M"
   },
   {
-   "t": "BDRX",
-   "n": "Biodexa Pharmaceuticals Plc",
-   "pct": 16.81,
-   "price": "$2.78",
-   "vol": "412K"
+   "t": "RENT",
+   "n": "Rent the Runway, Inc.",
+   "pct": 16.74,
+   "price": "$1.36",
+   "vol": "277K"
   },
   {
    "t": "FRGT",
@@ -165,8 +172,8 @@
   {
    "t": "PEPG",
    "n": "PepGen Inc.",
-   "pct": 11.54,
-   "price": "$4.88",
+   "pct": 12.69,
+   "price": "$4.93",
    "vol": "323K"
   }
  ]
