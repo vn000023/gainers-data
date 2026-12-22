@@ -2,10 +2,17 @@
  "date": "2026-12-22",
  "gainers": [
   {
+   "t": "HAIN",
+   "n": "The Hain Celestial Group, Inc.",
+   "pct": 82.84,
+   "price": "$0.12",
+   "vol": "94.92M"
+  },
+  {
    "t": "CPHI",
    "n": "China Pharma Holdings, Inc.",
-   "pct": 74.92,
-   "price": "$0.78",
+   "pct": 55.64,
+   "price": "$0.70",
    "vol": "160.43M"
   },
   {
@@ -28,13 +35,6 @@
    "pct": 41.72,
    "price": "$2.06",
    "vol": "40.03M"
-  },
-  {
-   "t": "HAIN",
-   "n": "The Hain Celestial Group, Inc.",
-   "pct": 40.32,
-   "price": "$0.10",
-   "vol": "94.92M"
   },
   {
    "t": "NCI",
@@ -114,11 +114,25 @@
    "vol": "7.63M"
   },
   {
+   "t": "ENSC",
+   "n": "Ensysce Biosciences, Inc.",
+   "pct": 25.36,
+   "price": "$0.44",
+   "vol": "4.14M"
+  },
+  {
    "t": "SKIL",
    "n": "Skillsoft Corp.",
    "pct": 24.14,
    "price": "$6.53",
    "vol": "1.39M"
+  },
+  {
+   "t": "RENT",
+   "n": "Rent the Runway, Inc.",
+   "pct": 23.71,
+   "price": "$1.44",
+   "vol": "277K"
   },
   {
    "t": "UAMY",
@@ -128,13 +142,6 @@
    "vol": "15.07M"
   },
   {
-   "t": "ENSC",
-   "n": "Ensysce Biosciences, Inc.",
-   "pct": 21.7,
-   "price": "$0.42",
-   "vol": "4.14M"
-  },
-  {
    "t": "VIVK",
    "n": "Vivakor, Inc.",
    "pct": 18.81,
@@ -142,11 +149,11 @@
    "vol": "523K"
   },
   {
-   "t": "RENT",
-   "n": "Rent the Runway, Inc.",
-   "pct": 18.45,
-   "price": "$1.38",
-   "vol": "277K"
+   "t": "FLO",
+   "n": "Flowers Foods, Inc.",
+   "pct": 16.56,
+   "price": "$5.32",
+   "vol": "996K"
   },
   {
    "t": "BATL",
@@ -154,13 +161,6 @@
    "pct": 16.37,
    "price": "$0.62",
    "vol": "6.99M"
-  },
-  {
-   "t": "FLO",
-   "n": "Flowers Foods, Inc.",
-   "pct": 16.12,
-   "price": "$5.30",
-   "vol": "980K"
   },
   {
    "t": "BDRX",
@@ -179,14 +179,14 @@
   {
    "t": "PEPG",
    "n": "PepGen Inc.",
-   "pct": 15.09,
-   "price": "$5.04",
+   "pct": 14.06,
+   "price": "$4.99",
    "vol": "323K"
   },
   {
    "t": "OPTU",
    "n": "Optimum Communications, Inc.",
-   "pct": 11.14,
+   "pct": 11.85,
    "price": "$0.52",
    "vol": "10.78M"
   }
