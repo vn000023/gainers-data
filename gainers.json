@@ -4,65 +4,65 @@
   {
    "t": "CPHI",
    "n": "China Pharma Holdings, Inc.",
-   "pct": 98.24,
-   "price": "$0.89",
-   "vol": "144.77M"
-  },
-  {
-   "t": "SIF",
-   "n": "SIFCO Industries, Inc.",
-   "pct": 46.93,
-   "price": "$31.84",
-   "vol": "1.19M"
+   "pct": 93.84,
+   "price": "$0.87",
+   "vol": "151.44M"
   },
   {
    "t": "SOC",
    "n": "Sable Offshore Corp.",
-   "pct": 45.16,
-   "price": "$0.67",
-   "vol": "146.38M"
+   "pct": 51.14,
+   "price": "$0.70",
+   "vol": "151.20M"
   },
   {
-   "t": "JUNS",
-   "n": "Jupiter Neurosciences, Inc.",
-   "pct": 41.4,
-   "price": "$3.04",
-   "vol": "37.88M"
-  },
-  {
-   "t": "DAVA",
-   "n": "Endava plc",
-   "pct": 40.34,
-   "price": "$1.67",
-   "vol": "4.12M"
+   "t": "SIF",
+   "n": "SIFCO Industries, Inc.",
+   "pct": 46.84,
+   "price": "$31.82",
+   "vol": "1.21M"
   },
   {
    "t": "VBIO",
    "n": "Valion Bio, Inc.",
-   "pct": 39.31,
-   "price": "$2.02",
-   "vol": "39.54M"
+   "pct": 38.62,
+   "price": "$2.01",
+   "vol": "39.64M"
   },
   {
-   "t": "FLD",
-   "n": "Fold Holdings, Inc.",
-   "pct": 35.89,
-   "price": "$0.24",
-   "vol": "44.63M"
+   "t": "DAVA",
+   "n": "Endava plc",
+   "pct": 36.13,
+   "price": "$1.62",
+   "vol": "4.27M"
+  },
+  {
+   "t": "JUNS",
+   "n": "Jupiter Neurosciences, Inc.",
+   "pct": 36.05,
+   "price": "$2.93",
+   "vol": "38.22M"
+  },
+  {
+   "t": "KLXE",
+   "n": "KLX Energy Services Holdings, Inc.",
+   "pct": 33.53,
+   "price": "$1.14",
+   "vol": "6.06M"
+  },
+  {
+   "t": "NAMI",
+   "n": "Jinxin Technology Holding Company",
+   "pct": 33.42,
+   "price": "$1.00",
+   "vol": "41.81M"
   },
   {
    "t": "AIMD",
    "n": "Ainos, Inc.",
-   "pct": 33.08,
-   "price": "$0.78",
-   "vol": "22.87M"
-  },
-  {
-   "t": "SRFM",
-   "n": "Surf Air Mobility Inc.",
-   "pct": 31.05,
-   "price": "$0.58",
-   "vol": "97.88M"
+   "pct": 31.21,
+   "price": "$0.77",
+   "vol": "23.13M"
   },
   {
    "t": "CTNT",
@@ -72,60 +72,60 @@
    "vol": "279K"
   },
   {
-   "t": "JDZG",
-   "n": "JIADE Limited",
-   "pct": 30.0,
-   "price": "$1.30",
-   "vol": "13.77M"
-  },
-  {
-   "t": "KLXE",
-   "n": "KLX Energy Services Holdings, Inc.",
-   "pct": 30.0,
-   "price": "$1.11",
-   "vol": "5.95M"
-  },
-  {
    "t": "SKIL",
    "n": "Skillsoft Corp.",
    "pct": 29.85,
    "price": "$6.83",
-   "vol": "1.08M"
+   "vol": "1.20M"
   },
   {
-   "t": "NAMI",
-   "n": "Jinxin Technology Holding Company",
-   "pct": 29.42,
-   "price": "$0.97",
-   "vol": "41.54M"
+   "t": "SRFM",
+   "n": "Surf Air Mobility Inc.",
+   "pct": 29.59,
+   "price": "$0.58",
+   "vol": "98.59M"
   },
   {
-   "t": "WYY",
-   "n": "WidePoint Corporation",
-   "pct": 24.34,
-   "price": "$10.88",
-   "vol": "7.43M"
+   "t": "JDZG",
+   "n": "JIADE Limited",
+   "pct": 29.0,
+   "price": "$1.29",
+   "vol": "13.80M"
   },
   {
-   "t": "OPTU",
-   "n": "Optimum Communications, Inc.",
-   "pct": 24.17,
-   "price": "$0.55",
-   "vol": "10.29M"
-  },
-  {
-   "t": "ENSC",
-   "n": "Ensysce Biosciences, Inc.",
-   "pct": 23.68,
-   "price": "$0.43",
-   "vol": "3.73M"
+   "t": "FLD",
+   "n": "Fold Holdings, Inc.",
+   "pct": 28.16,
+   "price": "$0.22",
+   "vol": "45.02M"
   },
   {
    "t": "BDRX",
    "n": "Biodexa Pharmaceuticals Plc",
-   "pct": 22.32,
-   "price": "$2.85",
-   "vol": "701K"
+   "pct": 27.47,
+   "price": "$2.97",
+   "vol": "764K"
+  },
+  {
+   "t": "WYY",
+   "n": "WidePoint Corporation",
+   "pct": 24.57,
+   "price": "$10.90",
+   "vol": "7.52M"
+  },
+  {
+   "t": "OPTU",
+   "n": "Optimum Communications, Inc.",
+   "pct": 22.33,
+   "price": "$0.55",
+   "vol": "10.78M"
+  },
+  {
+   "t": "ENSC",
+   "n": "Ensysce Biosciences, Inc.",
+   "pct": 21.94,
+   "price": "$0.43",
+   "vol": "4.14M"
   },
   {
    "t": "PMAX",
@@ -135,39 +135,39 @@
    "vol": "84.63M"
   },
   {
-   "t": "BATL",
-   "n": "Battalion Oil Corporation",
-   "pct": 21.43,
-   "price": "$0.65",
-   "vol": "6.99M"
-  },
-  {
    "t": "UAMY",
    "n": "United States Antimony Corporation",
-   "pct": 18.81,
-   "price": "$2.59",
+   "pct": 20.64,
+   "price": "$2.63",
    "vol": "11.76M"
   },
   {
    "t": "VIVK",
    "n": "Vivakor, Inc.",
-   "pct": 18.74,
+   "pct": 18.81,
    "price": "$0.84",
    "vol": "523K"
   },
   {
+   "t": "FLO",
+   "n": "Flowers Foods, Inc.",
+   "pct": 17.43,
+   "price": "$5.36",
+   "vol": "937K"
+  },
+  {
    "t": "RENT",
    "n": "Rent the Runway, Inc.",
-   "pct": 17.6,
-   "price": "$1.37",
+   "pct": 16.74,
+   "price": "$1.36",
    "vol": "277K"
   },
   {
-   "t": "FLO",
-   "n": "Flowers Foods, Inc.",
-   "pct": 16.56,
-   "price": "$5.32",
-   "vol": "937K"
+   "t": "BATL",
+   "n": "Battalion Oil Corporation",
+   "pct": 16.37,
+   "price": "$0.62",
+   "vol": "6.99M"
   },
   {
    "t": "FRGT",
@@ -179,8 +179,8 @@
   {
    "t": "PEPG",
    "n": "PepGen Inc.",
-   "pct": 13.03,
-   "price": "$4.95",
+   "pct": 15.09,
+   "price": "$5.04",
    "vol": "323K"
   }
  ]
