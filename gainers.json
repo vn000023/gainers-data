@@ -2,144 +2,130 @@
  "date": "2026-12-23",
  "gainers": [
   {
-   "t": "EHGO",
-   "n": "Eshallgo International Inc.",
-   "pct": 137.5,
-   "price": "$3.42",
-   "vol": "57.49M"
-  },
-  {
    "t": "HTCR",
    "n": "HeartCore Enterprises, Inc.",
-   "pct": 112.38,
-   "price": "$2.34",
-   "vol": "52.86M"
+   "pct": 135.07,
+   "price": "$2.59",
+   "vol": "54.46M"
+  },
+  {
+   "t": "EHGO",
+   "n": "Eshallgo International Inc.",
+   "pct": 124.31,
+   "price": "$3.23",
+   "vol": "59.16M"
   },
   {
    "t": "NCPL",
    "n": "Netcapital Inc.",
-   "pct": 64.78,
-   "price": "$0.49",
-   "vol": "91.58M"
-  },
-  {
-   "t": "VRAX",
-   "n": "Virax Biolabs Group Limited",
-   "pct": 57.66,
-   "price": "$0.58",
-   "vol": "92.80M"
+   "pct": 60.11,
+   "price": "$0.48",
+   "vol": "95.00M"
   },
   {
    "t": "HIHO",
    "n": "Highway Holdings Limited",
-   "pct": 55.3,
-   "price": "$0.97",
-   "vol": "147.66M"
+   "pct": 59.76,
+   "price": "$1.00",
+   "vol": "148.81M"
+  },
+  {
+   "t": "VRAX",
+   "n": "Virax Biolabs Group Limited",
+   "pct": 50.95,
+   "price": "$0.56",
+   "vol": "95.17M"
   },
   {
    "t": "JDZG",
    "n": "JIADE Limited",
-   "pct": 41.12,
-   "price": "$1.51",
-   "vol": "13.40M"
-  },
-  {
-   "t": "CLRO",
-   "n": "ClearOne, Inc.",
-   "pct": 39.29,
-   "price": "$5.53",
-   "vol": "14.58M"
-  },
-  {
-   "t": "TOPP",
-   "n": "Toppoint Holdings Inc.",
-   "pct": 36.9,
-   "price": "$0.49",
-   "vol": "10.39M"
+   "pct": 43.93,
+   "price": "$1.54",
+   "vol": "13.54M"
   },
   {
    "t": "GPRO",
    "n": "GoPro, Inc.",
-   "pct": 36.42,
-   "price": "$0.64",
-   "vol": "78.80M"
+   "pct": 39.99,
+   "price": "$0.66",
+   "vol": "95.59M"
   },
   {
-   "t": "CRML",
-   "n": "Critical Metals Corp.",
-   "pct": 36.11,
-   "price": "$3.43",
-   "vol": "55.52M"
+   "t": "CLRO",
+   "n": "ClearOne, Inc.",
+   "pct": 38.79,
+   "price": "$5.51",
+   "vol": "14.69M"
   },
   {
    "t": "GRSD",
    "n": "Grandstand Limited",
-   "pct": 34.89,
-   "price": "$0.68",
-   "vol": "16.91M"
+   "pct": 37.91,
+   "price": "$0.69",
+   "vol": "17.11M"
+  },
+  {
+   "t": "CRML",
+   "n": "Critical Metals Corp.",
+   "pct": 37.7,
+   "price": "$3.47",
+   "vol": "58.82M"
+  },
+  {
+   "t": "TOPP",
+   "n": "Toppoint Holdings Inc.",
+   "pct": 34.94,
+   "price": "$0.48",
+   "vol": "13.92M"
   },
   {
    "t": "ATCX",
    "n": "Atlas Critical Minerals Corporation",
-   "pct": 32.62,
-   "price": "$1.87",
-   "vol": "365K"
+   "pct": 34.75,
+   "price": "$1.90",
+   "vol": "375K"
   },
   {
    "t": "DDC",
    "n": "DDC Enterprise Limited",
-   "pct": 30.57,
+   "pct": 30.17,
    "price": "$0.85",
-   "vol": "53.73M"
-  },
-  {
-   "t": "SOC",
-   "n": "Sable Offshore Corp.",
-   "pct": 29.63,
-   "price": "$0.83",
-   "vol": "34.54M"
-  },
-  {
-   "t": "RETO",
-   "n": "ReTo Eco-Solutions, Inc.",
-   "pct": 27.43,
-   "price": "$6.04",
-   "vol": "16.87M"
-  },
-  {
-   "t": "ALOY",
-   "n": "REalloys Inc.",
-   "pct": 26.58,
-   "price": "$5.00",
-   "vol": "4.49M"
+   "vol": "54.09M"
   },
   {
    "t": "AVXL",
    "n": "Anavex Life Sciences Corp.",
-   "pct": 25.75,
-   "price": "$0.78",
-   "vol": "2.05M"
+   "pct": 27.24,
+   "price": "$0.79",
+   "vol": "2.12M"
   },
   {
-   "t": "MDXG",
-   "n": "MiMedx Group, Inc.",
-   "pct": 25.51,
-   "price": "$3.67",
-   "vol": "3.21M"
+   "t": "SOC",
+   "n": "Sable Offshore Corp.",
+   "pct": 26.85,
+   "price": "$0.81",
+   "vol": "36.81M"
+  },
+  {
+   "t": "ALOY",
+   "n": "REalloys Inc.",
+   "pct": 26.46,
+   "price": "$5.00",
+   "vol": "4.95M"
+  },
+  {
+   "t": "BENF",
+   "n": "Beneficient",
+   "pct": 25.4,
+   "price": "$0.73",
+   "vol": "531K"
   },
   {
    "t": "NWCL",
    "n": "newcleo plc",
-   "pct": 24.72,
-   "price": "$3.33",
+   "pct": 23.97,
+   "price": "$3.31",
    "vol": "809K"
-  },
-  {
-   "t": "USAR",
-   "n": "USA Rare Earth, Inc.",
-   "pct": 24.1,
-   "price": "$6.90",
-   "vol": "28.88M"
   },
   {
    "t": "NCT",
@@ -149,18 +135,25 @@
    "vol": "670K"
   },
   {
-   "t": "UPC",
-   "n": "Universe Pharmaceuticals INC",
-   "pct": 20.51,
-   "price": "$1.41",
-   "vol": "1.81M"
+   "t": "MDXG",
+   "n": "MiMedx Group, Inc.",
+   "pct": 23.55,
+   "price": "$3.62",
+   "vol": "3.21M"
   },
   {
-   "t": "GOVX",
-   "n": "GeoVax Labs, Inc.",
-   "pct": 17.83,
-   "price": "$3.04",
-   "vol": "283K"
+   "t": "USAR",
+   "n": "USA Rare Earth, Inc.",
+   "pct": 21.58,
+   "price": "$6.76",
+   "vol": "28.88M"
+  },
+  {
+   "t": "UPC",
+   "n": "Universe Pharmaceuticals INC",
+   "pct": 18.8,
+   "price": "$1.39",
+   "vol": "1.81M"
   },
   {
    "t": "ALLR",
@@ -198,18 +191,32 @@
    "vol": "8.76M"
   },
   {
+   "t": "RETO",
+   "n": "ReTo Eco-Solutions, Inc.",
+   "pct": 13.66,
+   "price": "$5.41",
+   "vol": "16.87M"
+  },
+  {
    "t": "CSAI",
    "n": "Cloudastructure Inc.",
-   "pct": 13.91,
-   "price": "$1.93",
+   "pct": 13.02,
+   "price": "$1.91",
    "vol": "3.95M"
   },
   {
    "t": "CJMB",
    "n": "Callan JMB Inc.",
-   "pct": 11.7,
+   "pct": 11.86,
    "price": "$0.28",
    "vol": "97.88M"
+  },
+  {
+   "t": "GOVX",
+   "n": "GeoVax Labs, Inc.",
+   "pct": 10.08,
+   "price": "$2.84",
+   "vol": "283K"
   }
  ]
 }
