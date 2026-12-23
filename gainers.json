@@ -65,6 +65,13 @@
    "vol": "14.75M"
   },
   {
+   "t": "NCI",
+   "n": "Neo-Concept International Group Holdings Limited",
+   "pct": 37.37,
+   "price": "$6.80",
+   "vol": "281K"
+  },
+  {
    "t": "CRML",
    "n": "Critical Metals Corp.",
    "pct": 36.51,
@@ -121,11 +128,11 @@
    "vol": "545K"
   },
   {
-   "t": "NWCL",
-   "n": "newcleo plc",
-   "pct": 25.05,
-   "price": "$3.32",
-   "vol": "809K"
+   "t": "AMOD",
+   "n": "Alpha Modus Holdings, Inc.",
+   "pct": 23.94,
+   "price": "$0.09",
+   "vol": "201.29M"
   },
   {
    "t": "NCT",
@@ -135,18 +142,25 @@
    "vol": "670K"
   },
   {
-   "t": "MDXG",
-   "n": "MiMedx Group, Inc.",
-   "pct": 22.35,
-   "price": "$3.59",
-   "vol": "3.21M"
+   "t": "NWCL",
+   "n": "newcleo plc",
+   "pct": 23.16,
+   "price": "$3.27",
+   "vol": "809K"
   },
   {
    "t": "USAR",
    "n": "USA Rare Earth, Inc.",
-   "pct": 21.31,
-   "price": "$6.75",
+   "pct": 21.22,
+   "price": "$6.74",
    "vol": "28.88M"
+  },
+  {
+   "t": "MDXG",
+   "n": "MiMedx Group, Inc.",
+   "pct": 18.94,
+   "price": "$3.49",
+   "vol": "3.21M"
   },
   {
    "t": "UPC",
@@ -154,6 +168,13 @@
    "pct": 18.8,
    "price": "$1.39",
    "vol": "1.81M"
+  },
+  {
+   "t": "FFR",
+   "n": "FF EAI Robotics Ecosystem Inc.",
+   "pct": 18.24,
+   "price": "$0.65",
+   "vol": "6.22M"
   },
   {
    "t": "ALLR",
@@ -165,23 +186,9 @@
   {
    "t": "CSAI",
    "n": "Cloudastructure Inc.",
-   "pct": 15.98,
-   "price": "$1.96",
+   "pct": 17.16,
+   "price": "$1.98",
    "vol": "3.95M"
-  },
-  {
-   "t": "FFR",
-   "n": "FF EAI Robotics Ecosystem Inc.",
-   "pct": 15.9,
-   "price": "$0.64",
-   "vol": "6.22M"
-  },
-  {
-   "t": "UP",
-   "n": "Wheels Up Experience Inc.",
-   "pct": 15.84,
-   "price": "$1.28",
-   "vol": "1.12M"
   },
   {
    "t": "ESYN",
@@ -198,11 +205,11 @@
    "vol": "8.76M"
   },
   {
-   "t": "CJMB",
-   "n": "Callan JMB Inc.",
-   "pct": 13.32,
-   "price": "$0.29",
-   "vol": "97.88M"
+   "t": "UP",
+   "n": "Wheels Up Experience Inc.",
+   "pct": 12.22,
+   "price": "$1.24",
+   "vol": "1.12M"
   },
   {
    "t": "RETO",
@@ -214,9 +221,16 @@
   {
    "t": "GOVX",
    "n": "GeoVax Labs, Inc.",
-   "pct": 10.08,
-   "price": "$2.84",
+   "pct": 10.66,
+   "price": "$2.86",
    "vol": "283K"
+  },
+  {
+   "t": "CJMB",
+   "n": "Callan JMB Inc.",
+   "pct": 10.59,
+   "price": "$0.28",
+   "vol": "97.88M"
   }
  ]
 }
