@@ -100,6 +100,13 @@
    "vol": "53.51M"
   },
   {
+   "t": "SOC",
+   "n": "Sable Offshore Corp.",
+   "pct": 28.75,
+   "price": "$0.83",
+   "vol": "17.68M"
+  },
+  {
    "t": "ALOY",
    "n": "REalloys Inc.",
    "pct": 26.58,
@@ -114,6 +121,13 @@
    "vol": "809K"
   },
   {
+   "t": "MDXG",
+   "n": "MiMedx Group, Inc.",
+   "pct": 24.74,
+   "price": "$3.66",
+   "vol": "2.08M"
+  },
+  {
    "t": "AVXL",
    "n": "Anavex Life Sciences Corp.",
    "pct": 24.73,
@@ -121,11 +135,11 @@
    "vol": "1.95M"
   },
   {
-   "t": "SOC",
-   "n": "Sable Offshore Corp.",
-   "pct": 22.81,
-   "price": "$0.79",
-   "vol": "17.68M"
+   "t": "USAR",
+   "n": "USA Rare Earth, Inc.",
+   "pct": 22.75,
+   "price": "$6.83",
+   "vol": "28.88M"
   },
   {
    "t": "ALLR",
@@ -133,13 +147,6 @@
    "pct": 22.19,
    "price": "$0.28",
    "vol": "342K"
-  },
-  {
-   "t": "MDXG",
-   "n": "MiMedx Group, Inc.",
-   "pct": 21.33,
-   "price": "$3.56",
-   "vol": "2.08M"
   },
   {
    "t": "ESYN",
@@ -154,13 +161,6 @@
    "pct": 20.51,
    "price": "$1.41",
    "vol": "1.81M"
-  },
-  {
-   "t": "USAR",
-   "n": "USA Rare Earth, Inc.",
-   "pct": 20.32,
-   "price": "$6.69",
-   "vol": "28.88M"
   },
   {
    "t": "UP",
@@ -184,20 +184,6 @@
    "vol": "6.22M"
   },
   {
-   "t": "TREO",
-   "n": "Tactical Resources Corp.",
-   "pct": 15.3,
-   "price": "$4.37",
-   "vol": "262K"
-  },
-  {
-   "t": "CJMB",
-   "n": "Callan JMB Inc.",
-   "pct": 14.95,
-   "price": "$0.29",
-   "vol": "97.88M"
-  },
-  {
    "t": "LGHL",
    "n": "Lion Group Holding Ltd.",
    "pct": 14.26,
@@ -214,9 +200,16 @@
   {
    "t": "CSAI",
    "n": "Cloudastructure Inc.",
-   "pct": 13.02,
-   "price": "$1.91",
+   "pct": 13.31,
+   "price": "$1.92",
    "vol": "3.95M"
+  },
+  {
+   "t": "CJMB",
+   "n": "Callan JMB Inc.",
+   "pct": 11.42,
+   "price": "$0.28",
+   "vol": "97.88M"
   }
  ]
 }
