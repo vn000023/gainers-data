@@ -107,18 +107,18 @@
    "vol": "16.87M"
   },
   {
+   "t": "ALOY",
+   "n": "REalloys Inc.",
+   "pct": 26.58,
+   "price": "$5.00",
+   "vol": "4.49M"
+  },
+  {
    "t": "AVXL",
    "n": "Anavex Life Sciences Corp.",
    "pct": 25.75,
    "price": "$0.78",
    "vol": "2.05M"
-  },
-  {
-   "t": "ALOY",
-   "n": "REalloys Inc.",
-   "pct": 25.7,
-   "price": "$4.94",
-   "vol": "4.49M"
   },
   {
    "t": "MDXG",
@@ -128,32 +128,25 @@
    "vol": "3.21M"
   },
   {
-   "t": "NCT",
-   "n": "Intercont (Cayman) Limited",
-   "pct": 23.7,
-   "price": "$8.82",
-   "vol": "670K"
+   "t": "NWCL",
+   "n": "newcleo plc",
+   "pct": 24.72,
+   "price": "$3.33",
+   "vol": "809K"
   },
   {
    "t": "USAR",
    "n": "USA Rare Earth, Inc.",
-   "pct": 22.48,
-   "price": "$6.81",
+   "pct": 24.1,
+   "price": "$6.90",
    "vol": "28.88M"
   },
   {
-   "t": "NWCL",
-   "n": "newcleo plc",
-   "pct": 22.22,
-   "price": "$3.25",
-   "vol": "809K"
-  },
-  {
-   "t": "ALLR",
-   "n": "Allarity Therapeutics, Inc.",
-   "pct": 22.19,
-   "price": "$0.28",
-   "vol": "342K"
+   "t": "NCT",
+   "n": "Intercont (Cayman) Limited",
+   "pct": 23.56,
+   "price": "$8.81",
+   "vol": "670K"
   },
   {
    "t": "UPC",
@@ -163,18 +156,18 @@
    "vol": "1.81M"
   },
   {
-   "t": "UP",
-   "n": "Wheels Up Experience Inc.",
-   "pct": 18.55,
-   "price": "$1.31",
-   "vol": "1.12M"
-  },
-  {
    "t": "GOVX",
    "n": "GeoVax Labs, Inc.",
    "pct": 17.83,
    "price": "$3.04",
    "vol": "283K"
+  },
+  {
+   "t": "ALLR",
+   "n": "Allarity Therapeutics, Inc.",
+   "pct": 17.81,
+   "price": "$0.27",
+   "vol": "342K"
   },
   {
    "t": "ESYN",
@@ -191,6 +184,13 @@
    "vol": "6.22M"
   },
   {
+   "t": "UP",
+   "n": "Wheels Up Experience Inc.",
+   "pct": 15.84,
+   "price": "$1.28",
+   "vol": "1.12M"
+  },
+  {
    "t": "LGHL",
    "n": "Lion Group Holding Ltd.",
    "pct": 14.26,
@@ -200,14 +200,14 @@
   {
    "t": "CSAI",
    "n": "Cloudastructure Inc.",
-   "pct": 13.02,
-   "price": "$1.91",
+   "pct": 13.91,
+   "price": "$1.93",
    "vol": "3.95M"
   },
   {
    "t": "CJMB",
    "n": "Callan JMB Inc.",
-   "pct": 11.42,
+   "pct": 11.7,
    "price": "$0.28",
    "vol": "97.88M"
   }
