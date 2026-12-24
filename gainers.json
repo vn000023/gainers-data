@@ -4,100 +4,107 @@
   {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 178.61,
-   "price": "$5.21",
-   "vol": "19.51M"
+   "pct": 166.84,
+   "price": "$4.99",
+   "vol": "20.66M"
   },
   {
    "t": "XIFR",
    "n": "XPLR Infrastructure, LP",
    "pct": 96.46,
    "price": "$10.83",
-   "vol": "20.55M"
+   "vol": "20.90M"
   },
   {
    "t": "AXNX",
    "n": "Axonex AI Group Limited",
-   "pct": 86.56,
-   "price": "$1.68",
-   "vol": "22.56M"
+   "pct": 83.23,
+   "price": "$1.65",
+   "vol": "23.23M"
   },
   {
    "t": "CLRB",
    "n": "Cellectar Biosciences, Inc.",
-   "pct": 76.52,
-   "price": "$1.03",
-   "vol": "98.41M"
+   "pct": 79.95,
+   "price": "$1.05",
+   "vol": "99.93M"
   },
   {
    "t": "FBLG",
    "n": "FibroBiologics, Inc.",
    "pct": 59.5,
    "price": "$0.03",
-   "vol": "846.42M"
-  },
-  {
-   "t": "BQ",
-   "n": "Boqii Holding Limited",
-   "pct": 57.08,
-   "price": "$0.82",
-   "vol": "13.82M"
+   "vol": "855.17M"
   },
   {
    "t": "RGP",
    "n": "Resources Connection, Inc.",
-   "pct": 48.76,
-   "price": "$3.00",
-   "vol": "8.00M"
+   "pct": 50.99,
+   "price": "$3.05",
+   "vol": "8.61M"
   },
   {
-   "t": "ESLA",
-   "n": "Estrella Immunopharma, Inc.",
-   "pct": 44.42,
-   "price": "$0.65",
-   "vol": "665K"
+   "t": "WNW",
+   "n": "Meiwu Technology Company Limited",
+   "pct": 48.44,
+   "price": "$0.85",
+   "vol": "17.02M"
+  },
+  {
+   "t": "BQ",
+   "n": "Boqii Holding Limited",
+   "pct": 47.98,
+   "price": "$0.77",
+   "vol": "17.96M"
   },
   {
    "t": "NUCL",
    "n": "Eagle Nuclear Energy Corp.",
-   "pct": 36.82,
-   "price": "$3.27",
-   "vol": "2.24M"
+   "pct": 38.91,
+   "price": "$3.32",
+   "vol": "2.33M"
   },
   {
-   "t": "JUNS",
-   "n": "Jupiter Neurosciences, Inc.",
-   "pct": 35.71,
-   "price": "$3.99",
-   "vol": "25.91M"
+   "t": "ESLA",
+   "n": "Estrella Immunopharma, Inc.",
+   "pct": 37.02,
+   "price": "$0.62",
+   "vol": "724K"
   },
   {
    "t": "TAOP",
    "n": "Taoping Inc.",
-   "pct": 34.18,
+   "pct": 33.56,
    "price": "$0.24",
-   "vol": "92.17M"
+   "vol": "92.59M"
+  },
+  {
+   "t": "JUNS",
+   "n": "Jupiter Neurosciences, Inc.",
+   "pct": 31.63,
+   "price": "$3.87",
+   "vol": "26.09M"
   },
   {
    "t": "FOFO",
    "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 31.96,
+   "pct": 28.55,
    "price": "$0.20",
-   "vol": "230.72M"
-  },
-  {
-   "t": "TEAD",
-   "n": "Teads Holding Co.",
-   "pct": 29.02,
-   "price": "$0.14",
-   "vol": "156.60M"
+   "vol": "236.77M"
   },
   {
    "t": "CMRC",
    "n": "Commerce.com, Inc.",
-   "pct": 26.65,
+   "pct": 26.77,
    "price": "$4.12",
-   "vol": "21.06M"
+   "vol": "21.29M"
+  },
+  {
+   "t": "TEAD",
+   "n": "Teads Holding Co.",
+   "pct": 25.77,
+   "price": "$0.14",
+   "vol": "158.35M"
   },
   {
    "t": "EHGO",
@@ -107,20 +114,6 @@
    "vol": "16.97M"
   },
   {
-   "t": "CAN",
-   "n": "Canaan Inc.",
-   "pct": 24.14,
-   "price": "$1.80",
-   "vol": "746K"
-  },
-  {
-   "t": "SPWR",
-   "n": "SunPower Inc.",
-   "pct": 23.97,
-   "price": "$6.93",
-   "vol": "251K"
-  },
-  {
    "t": "INAB",
    "n": "IN8bio, Inc.",
    "pct": 23.8,
@@ -128,25 +121,39 @@
    "vol": "800K"
   },
   {
-   "t": "WNW",
-   "n": "Meiwu Technology Company Limited",
-   "pct": 23.37,
-   "price": "$0.71",
-   "vol": "16.11M"
+   "t": "CAN",
+   "n": "Canaan Inc.",
+   "pct": 23.45,
+   "price": "$1.79",
+   "vol": "746K"
+  },
+  {
+   "t": "SPWR",
+   "n": "SunPower Inc.",
+   "pct": 23.43,
+   "price": "$6.90",
+   "vol": "262K"
   },
   {
    "t": "XRX",
    "n": "Xerox Holdings Corporation",
-   "pct": 22.32,
-   "price": "$1.43",
-   "vol": "28.86M"
+   "pct": 23.18,
+   "price": "$1.44",
+   "vol": "29.30M"
   },
   {
    "t": "AGLT",
    "n": "Agility Robotics, Inc.",
-   "pct": 20.36,
-   "price": "$17.50",
+   "pct": 21.25,
+   "price": "$17.63",
    "vol": "7.20M"
+  },
+  {
+   "t": "LIS",
+   "n": "LIS Technologies Inc.",
+   "pct": 20.38,
+   "price": "$9.45",
+   "vol": "269K"
   },
   {
    "t": "JDZG",
@@ -163,6 +170,13 @@
    "vol": "1.21M"
   },
   {
+   "t": "MBOT",
+   "n": "Microbot Medical Inc.",
+   "pct": 17.06,
+   "price": "$0.66",
+   "vol": "792K"
+  },
+  {
    "t": "SWRD",
    "n": "Stewards, Inc.",
    "pct": 16.94,
@@ -170,18 +184,11 @@
    "vol": "285K"
   },
   {
-   "t": "MBOT",
-   "n": "Microbot Medical Inc.",
-   "pct": 14.75,
-   "price": "$0.65",
-   "vol": "728K"
-  },
-  {
    "t": "LIMN",
    "n": "Liminatus Pharma, Inc.",
-   "pct": 14.32,
-   "price": "$5.03",
-   "vol": "535K"
+   "pct": 12.5,
+   "price": "$4.95",
+   "vol": "540K"
   }
  ]
 }
