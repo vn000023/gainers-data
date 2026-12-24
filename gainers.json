@@ -2,24 +2,17 @@
  "date": "2026-12-24",
  "gainers": [
   {
-   "t": "WNW",
-   "n": "Meiwu Technology Company Limited",
-   "pct": 154.52,
-   "price": "$1.47",
-   "vol": "75.54M"
-  },
-  {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 120.86,
-   "price": "$4.13",
+   "pct": 157.75,
+   "price": "$4.82",
    "vol": "28.22M"
   },
   {
    "t": "CLRB",
    "n": "Cellectar Biosciences, Inc.",
-   "pct": 117.65,
-   "price": "$1.27",
+   "pct": 110.75,
+   "price": "$1.23",
    "vol": "134.94M"
   },
   {
@@ -30,81 +23,116 @@
    "vol": "23.75M"
   },
   {
-   "t": "TAOP",
-   "n": "Taoping Inc.",
-   "pct": 64.7,
-   "price": "$0.29",
-   "vol": "102.51M"
-  },
-  {
-   "t": "FBLG",
-   "n": "FibroBiologics, Inc.",
-   "pct": 64.0,
-   "price": "$0.03",
-   "vol": "962.45M"
-  },
-  {
-   "t": "NUCL",
-   "n": "Eagle Nuclear Energy Corp.",
-   "pct": 60.25,
-   "price": "$3.83",
-   "vol": "5.61M"
-  },
-  {
-   "t": "TEAD",
-   "n": "Teads Holding Co.",
-   "pct": 59.35,
-   "price": "$0.17",
-   "vol": "280.40M"
-  },
-  {
-   "t": "WTF",
-   "n": "Waton Financial Limited",
-   "pct": 57.3,
-   "price": "$0.83",
-   "vol": "4.22M"
+   "t": "WNW",
+   "n": "Meiwu Technology Company Limited",
+   "pct": 94.53,
+   "price": "$1.12",
+   "vol": "75.54M"
   },
   {
    "t": "AXNX",
    "n": "Axonex AI Group Limited",
-   "pct": 52.14,
-   "price": "$1.37",
+   "pct": 73.79,
+   "price": "$1.57",
    "vol": "25.72M"
+  },
+  {
+   "t": "TEAD",
+   "n": "Teads Holding Co.",
+   "pct": 68.93,
+   "price": "$0.18",
+   "vol": "280.40M"
+  },
+  {
+   "t": "FBLG",
+   "n": "FibroBiologics, Inc.",
+   "pct": 65.0,
+   "price": "$0.03",
+   "vol": "962.45M"
+  },
+  {
+   "t": "TAOP",
+   "n": "Taoping Inc.",
+   "pct": 64.19,
+   "price": "$0.29",
+   "vol": "102.51M"
+  },
+  {
+   "t": "NUCL",
+   "n": "Eagle Nuclear Energy Corp.",
+   "pct": 53.97,
+   "price": "$3.68",
+   "vol": "5.61M"
+  },
+  {
+   "t": "REBN",
+   "n": "Reborn Coffee, Inc.",
+   "pct": 49.06,
+   "price": "$1.03",
+   "vol": "358K"
+  },
+  {
+   "t": "BQ",
+   "n": "Boqii Holding Limited",
+   "pct": 47.12,
+   "price": "$0.77",
+   "vol": "27.48M"
   },
   {
    "t": "RGP",
    "n": "Resources Connection, Inc.",
-   "pct": 42.08,
-   "price": "$2.87",
+   "pct": 39.85,
+   "price": "$2.83",
    "vol": "10.82M"
-  },
-  {
-   "t": "JUNS",
-   "n": "Jupiter Neurosciences, Inc.",
-   "pct": 40.82,
-   "price": "$4.14",
-   "vol": "28.13M"
   },
   {
    "t": "MWYN",
    "n": "Marwynn Holdings, Inc.",
-   "pct": 34.3,
-   "price": "$1.00",
+   "pct": 35.53,
+   "price": "$1.01",
    "vol": "2.67M"
+  },
+  {
+   "t": "MBOT",
+   "n": "Microbot Medical Inc.",
+   "pct": 33.21,
+   "price": "$0.75",
+   "vol": "1.96M"
+  },
+  {
+   "t": "CBUS",
+   "n": "Cibus, Inc.",
+   "pct": 30.82,
+   "price": "$0.65",
+   "vol": "415K"
   },
   {
    "t": "JDZG",
    "n": "JIADE Limited",
-   "pct": 29.73,
-   "price": "$1.92",
+   "pct": 30.41,
+   "price": "$1.93",
    "vol": "10.41M"
   },
   {
-   "t": "ESLA",
-   "n": "Estrella Immunopharma, Inc.",
-   "pct": 27.76,
-   "price": "$0.57",
-   "vol": "914K"
+   "t": "HUMA",
+   "n": "Humacyte, Inc.",
+   "pct": 29.93,
+   "price": "$0.56",
+   "vol": "6.39M"
+  },
+  {
+   "t": "JUNS",
+   "n": "Jupiter Neurosciences, Inc.",
+   "pct": 29.42,
+   "price": "$3.81",
+   "vol": "28.13M"
+  },
+  {
+   "t": "SPWR",
+   "n": "SunPower Inc.",
+   "pct": 27.73,
+   "price": "$7.14",
+   "vol": "405K"
   },
   {
    "t": "KXIN",
@@ -116,30 +144,9 @@
   {
    "t": "CMRC",
    "n": "Commerce.com, Inc.",
-   "pct": 26.92,
+   "pct": 27.08,
    "price": "$4.13",
    "vol": "24.09M"
-  },
-  {
-   "t": "BQ",
-   "n": "Boqii Holding Limited",
-   "pct": 26.92,
-   "price": "$0.66",
-   "vol": "27.48M"
-  },
-  {
-   "t": "MBOT",
-   "n": "Microbot Medical Inc.",
-   "pct": 26.46,
-   "price": "$0.71",
-   "vol": "1.96M"
-  },
-  {
-   "t": "SPWR",
-   "n": "SunPower Inc.",
-   "pct": 26.12,
-   "price": "$7.05",
-   "vol": "405K"
   },
   {
    "t": "CAN",
@@ -149,59 +156,66 @@
    "vol": "971K"
   },
   {
-   "t": "AGLT",
-   "n": "Agility Robotics, Inc.",
-   "pct": 23.8,
-   "price": "$18.00",
-   "vol": "9.95M"
-  },
-  {
-   "t": "HCWB",
-   "n": "HCW Biologics Inc.",
-   "pct": 23.68,
-   "price": "$1.88",
-   "vol": "251K"
+   "t": "ESLA",
+   "n": "Estrella Immunopharma, Inc.",
+   "pct": 24.49,
+   "price": "$0.56",
+   "vol": "914K"
   },
   {
    "t": "LIS",
    "n": "LIS Technologies Inc.",
-   "pct": 22.21,
-   "price": "$9.52",
+   "pct": 23.88,
+   "price": "$9.65",
    "vol": "347K"
+  },
+  {
+   "t": "HCWB",
+   "n": "HCW Biologics Inc.",
+   "pct": 23.03,
+   "price": "$1.87",
+   "vol": "251K"
+  },
+  {
+   "t": "AGLT",
+   "n": "Agility Robotics, Inc.",
+   "pct": 21.74,
+   "price": "$17.73",
+   "vol": "9.95M"
+  },
+  {
+   "t": "EHGO",
+   "n": "Eshallgo International Inc.",
+   "pct": 20.59,
+   "price": "$3.46",
+   "vol": "17.80M"
   },
   {
    "t": "OGI",
    "n": "Organigram Global Inc.",
-   "pct": 22.02,
-   "price": "$0.62",
+   "pct": 19.8,
+   "price": "$0.61",
    "vol": "1.67M"
   },
   {
    "t": "SWRD",
    "n": "Stewards, Inc.",
-   "pct": 20.73,
-   "price": "$2.97",
+   "pct": 17.48,
+   "price": "$2.89",
    "vol": "413K"
-  },
-  {
-   "t": "EHGO",
-   "n": "Eshallgo International Inc.",
-   "pct": 17.98,
-   "price": "$3.38",
-   "vol": "17.80M"
   },
   {
    "t": "XRX",
    "n": "Xerox Holdings Corporation",
-   "pct": 17.95,
-   "price": "$1.38",
+   "pct": 14.53,
+   "price": "$1.34",
    "vol": "35.82M"
   },
   {
    "t": "XTND",
    "n": "Xtend AI Robotics, Inc.",
-   "pct": 15.55,
-   "price": "$3.01",
+   "pct": 13.82,
+   "price": "$2.97",
    "vol": "2.73M"
   },
   {
