@@ -107,6 +107,13 @@
    "vol": "914K"
   },
   {
+   "t": "KXIN",
+   "n": "Kaixin Holdings",
+   "pct": 27.59,
+   "price": "$5.97",
+   "vol": "556K"
+  },
+  {
    "t": "CMRC",
    "n": "Commerce.com, Inc.",
    "pct": 26.92,
@@ -149,6 +156,13 @@
    "vol": "9.95M"
   },
   {
+   "t": "HCWB",
+   "n": "HCW Biologics Inc.",
+   "pct": 23.68,
+   "price": "$1.88",
+   "vol": "251K"
+  },
+  {
    "t": "LIS",
    "n": "LIS Technologies Inc.",
    "pct": 22.21,
@@ -189,13 +203,6 @@
    "pct": 15.55,
    "price": "$3.01",
    "vol": "2.73M"
-  },
-  {
-   "t": "KXIN",
-   "n": "Kaixin Holdings",
-   "pct": 11.69,
-   "price": "$5.16",
-   "vol": "556K"
   },
   {
    "t": "INAB",
