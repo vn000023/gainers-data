@@ -2,213 +2,227 @@
  "date": "2026-12-28",
  "gainers": [
   {
+   "t": "BDAI",
    "n": "Biddance AI Systems, Inc.",
    "pct": 97.73,
    "price": "$2.61",
-   "t": "BDAI",
    "vol": "40.50M"
   },
   {
-   "n": "China SXT Pharmaceuticals, Inc.",
-   "pct": 76.74,
-   "price": "$0.726",
    "t": "SXTC",
+   "n": "China SXT Pharmaceuticals, Inc.",
+   "pct": 91.31,
+   "price": "$0.83",
    "vol": "84.44M"
   },
   {
-   "n": "Australian Oilseeds Holdings Limited",
-   "pct": 60.58,
-   "price": "$1.67",
    "t": "COOT",
+   "n": "Australian Oilseeds Holdings Limited",
+   "pct": 66.2,
+   "price": "$1.73",
    "vol": "59.29M"
-  },
-  {
-   "n": "U Power Limited",
-   "pct": 56.54,
-   "price": "$6.34",
-   "t": "UCAR",
-   "vol": "1.01M"
-  },
-  {
-   "n": "Tradr 2X Long CRML Daily ETF",
-   "pct": 55.82,
-   "price": "$2.945",
-   "t": "CRMX",
-   "vol": "282K"
-  },
-  {
-   "n": "Murano Global Investments Plc",
-   "pct": 46.8,
-   "price": "$0.22",
-   "t": "MRNO",
-   "vol": "120.99M"
-  },
-  {
-   "n": "Goodvision AI Holding Limited",
-   "pct": 43.72,
-   "price": "$6.41",
-   "t": "GVAI",
-   "vol": "805K"
-  },
-  {
-   "n": "The Beachbody Company, Inc.",
-   "pct": 40.46,
-   "price": "$2.76",
-   "t": "BODI",
-   "vol": "1.59M"
-  },
-  {
-   "n": "TMD Energy Limited",
-   "pct": 39.14,
-   "price": "$0.668",
-   "t": "TMDE",
-   "vol": "33.28M"
-  },
-  {
-   "n": "Borealis Foods Inc.",
-   "pct": 36.54,
-   "price": "$1.065",
-   "t": "BRLS",
-   "vol": "6.99M"
-  },
-  {
-   "n": "Simpple Ltd.",
-   "pct": 35.68,
-   "price": "$2.89",
-   "t": "SPPL",
-   "vol": "33.43M"
-  },
-  {
-   "t": "FFR",
-   "n": "FF EAI Robotics Ecosystem Inc.",
-   "pct": 32.57,
-   "price": "$0.95",
-   "vol": "1.31M"
-  },
-  {
-   "n": "GoPro, Inc.",
-   "pct": 30.81,
-   "price": "$0.932",
-   "t": "GPRO",
-   "vol": "154.51M"
-  },
-  {
-   "n": "InspireMD, Inc.",
-   "pct": 29.62,
-   "price": "$0.544",
-   "t": "NSPR",
-   "vol": "57.56M"
-  },
-  {
-   "n": "Titan Mining Corporation",
-   "pct": 28.36,
-   "price": "$1.72",
-   "t": "TII",
-   "vol": "922K"
-  },
-  {
-   "n": "Xerox Holdings Corporation",
-   "pct": 28.24,
-   "price": "$1.68",
-   "t": "XRX",
-   "vol": "42.09M"
-  },
-  {
-   "n": "Leverage Shares 2X Long USAR Daily ETF",
-   "pct": 27.63,
-   "price": "$13.33",
-   "t": "USGG",
-   "vol": "774K"
   },
   {
    "t": "CTW",
    "n": "CTW Cayman",
-   "pct": 27.45,
-   "price": "$1.30",
+   "pct": 61.91,
+   "price": "$1.57",
    "vol": "696K"
   },
   {
-   "n": "Conduent Incorporated",
-   "pct": 25.99,
-   "price": "$0.974",
+   "t": "CRMX",
+   "n": "Tradr 2X Long CRML Daily ETF",
+   "pct": 58.99,
+   "price": "$3.005",
+   "vol": "282K"
+  },
+  {
+   "t": "UCAR",
+   "n": "U Power Limited",
+   "pct": 56.54,
+   "price": "$6.34",
+   "vol": "1.01M"
+  },
+  {
+   "t": "MRNO",
+   "n": "Murano Global Investments Plc",
+   "pct": 49.83,
+   "price": "$0.2225",
+   "vol": "120.99M"
+  },
+  {
+   "t": "BODI",
+   "n": "The Beachbody Company, Inc.",
+   "pct": 49.22,
+   "price": "$2.88",
+   "vol": "1.59M"
+  },
+  {
+   "t": "GVAI",
+   "n": "Goodvision AI Holding Limited",
+   "pct": 43.72,
+   "price": "$6.41",
+   "vol": "805K"
+  },
+  {
+   "t": "TMDE",
+   "n": "TMD Energy Limited",
+   "pct": 42.57,
+   "price": "$0.685",
+   "vol": "33.28M"
+  },
+  {
+   "t": "BRLS",
+   "n": "Borealis Foods Inc.",
+   "pct": 36.54,
+   "price": "$1.065",
+   "vol": "6.99M"
+  },
+  {
+   "t": "SPPL",
+   "n": "Simpple Ltd.",
+   "pct": 36.26,
+   "price": "$2.875",
+   "vol": "33.43M"
+  },
+  {
+   "t": "TII",
+   "n": "Titan Mining Corporation",
+   "pct": 32.71,
+   "price": "$1.765",
+   "vol": "922K"
+  },
+  {
+   "t": "FFR",
+   "n": "FF EAI Robotics Ecosystem Inc.",
+   "pct": 32.41,
+   "price": "$0.947",
+   "vol": "1.31M"
+  },
+  {
+   "t": "XRX",
+   "n": "Xerox Holdings Corporation",
+   "pct": 32.31,
+   "price": "$1.72",
+   "vol": "42.09M"
+  },
+  {
+   "t": "NSPR",
+   "n": "InspireMD, Inc.",
+   "pct": 30.73,
+   "price": "$0.53",
+   "vol": "57.56M"
+  },
+  {
+   "t": "GPRO",
+   "n": "GoPro, Inc.",
+   "pct": 30.46,
+   "price": "$0.921",
+   "vol": "154.51M"
+  },
+  {
+   "t": "CSAI",
+   "n": "Cloudastructure, Inc.",
+   "pct": 29.33,
+   "price": "$2.69",
+   "vol": "2.49M"
+  },
+  {
    "t": "CNDT",
+   "n": "Conduent Incorporated",
+   "pct": 28.88,
+   "price": "$0.988",
    "vol": "10.94M"
   },
   {
-   "n": "Exicure, Inc.",
-   "pct": 25.14,
-   "price": "$2.19",
-   "t": "XCUR",
-   "vol": "316K"
-  },
-  {
-   "n": "Eshallgo International Inc",
-   "pct": 24.78,
-   "price": "$4.28",
    "t": "EHGO",
+   "n": "Eshallgo International Inc",
+   "pct": 28.86,
+   "price": "$4.42",
    "vol": "17.29M"
   },
   {
-   "n": "New Fortress Energy Inc.",
-   "pct": 24.43,
-   "price": "$5.45",
+   "t": "ENRD",
+   "n": "Einride AB",
+   "pct": 27.32,
+   "price": "$0.385",
+   "vol": "2.05M"
+  },
+  {
    "t": "NFE",
+   "n": "New Fortress Energy Inc.",
+   "pct": 25.11,
+   "price": "$5.48",
    "vol": "990K"
   },
   {
-   "n": "Critical Metals Corp.",
-   "pct": 23.47,
-   "price": "$3.63",
+   "t": "USGG",
+   "n": "Leverage Shares 2X Long USAR Daily ETF",
+   "pct": 25.0,
+   "price": "$13.05",
+   "vol": "774K"
+  },
+  {
+   "t": "RFL",
+   "n": "Rafael Holdings, Inc.",
+   "pct": 24.41,
+   "price": "$1.099",
+   "vol": "20.86M"
+  },
+  {
    "t": "CRML",
+   "n": "Critical Metals Corp.",
+   "pct": 24.32,
+   "price": "$3.655",
    "vol": "70.78M"
   },
   {
-   "n": "AZIO AI Holdings, Inc.",
-   "pct": 19.45,
-   "price": "$0.371",
-   "t": "AZIO",
-   "vol": "25.51M"
+   "t": "XCUR",
+   "n": "Exicure, Inc.",
+   "pct": 24.0,
+   "price": "$2.17",
+   "vol": "316K"
   },
   {
-   "n": "Canaan Inc.",
-   "pct": 16.95,
-   "price": "$2.07",
+   "t": "VEEE",
+   "n": "Twin Vee Powercats Co.",
+   "pct": 21.95,
+   "price": "$7.39",
+   "vol": "562K"
+  },
+  {
    "t": "CAN",
+   "n": "Canaan Inc.",
+   "pct": 15.82,
+   "price": "$2.05",
    "vol": "1.07M"
   },
   {
+   "t": "MYND",
    "n": "Mynd.ai, Inc.",
    "pct": 15.56,
    "price": "$1.56",
-   "t": "MYND",
    "vol": "406K"
   },
   {
+   "t": "CBRZ",
    "n": "Tradr 2X Short CBRS Daily ETF",
    "pct": 14.73,
-   "price": "$7.4",
-   "t": "CBRZ",
+   "price": "$7.40",
    "vol": "735K"
   },
   {
-   "n": "Sadot Group Inc.",
-   "pct": 13.89,
-   "price": "$1.23",
    "t": "SDOT",
+   "n": "Sadot Group Inc.",
+   "pct": 12.04,
+   "price": "$1.21",
    "vol": "2.87M"
   },
   {
-   "n": "Twin Vee Powercats Co.",
-   "pct": 12.07,
-   "price": "$7.52",
-   "t": "VEEE",
-   "vol": "476K"
-  },
-  {
-   "n": "Annovis Bio, Inc.",
-   "pct": 11.99,
-   "price": "$1.915",
    "t": "ANVS",
+   "n": "Annovis Bio, Inc.",
+   "pct": 10.23,
+   "price": "$1.885",
    "vol": "3.41M"
   }
  ]
