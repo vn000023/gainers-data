@@ -4,23 +4,16 @@
   {
    "t": "BDAI",
    "n": "Biddance AI Systems, Inc.",
-   "pct": 100.0,
-   "price": "$2.64",
-   "vol": "28.96M"
+   "pct": 97.73,
+   "price": "$2.61",
+   "vol": "33.36M"
   },
   {
    "t": "SXTC",
    "n": "China SXT Pharmaceuticals, Inc.",
-   "pct": 81.92,
+   "pct": 81.85,
    "price": "$0.75",
-   "vol": "17.19M"
-  },
-  {
-   "t": "COOT",
-   "n": "Australian Oilseeds Holdings Limited",
-   "pct": 69.23,
-   "price": "$1.76",
-   "vol": "54.02M"
+   "vol": "40.38M"
   },
   {
    "t": "CRMX",
@@ -30,122 +23,143 @@
    "vol": "282K"
   },
   {
-   "t": "SPPL",
-   "n": "Simpple Ltd.",
-   "pct": 39.91,
-   "price": "$2.98",
-   "vol": "28.43M"
+   "t": "COOT",
+   "n": "Australian Oilseeds Holdings Limited",
+   "pct": 57.69,
+   "price": "$1.64",
+   "vol": "55.96M"
   },
   {
-   "t": "CNDT",
-   "n": "Conduent Incorporated",
-   "pct": 33.2,
-   "price": "$1.03",
-   "vol": "7.73M"
+   "t": "SPPL",
+   "n": "Simpple Ltd.",
+   "pct": 42.25,
+   "price": "$3.03",
+   "vol": "29.40M"
+  },
+  {
+   "t": "GVAI",
+   "n": "Goodvision AI Holding Limited",
+   "pct": 38.34,
+   "price": "$6.17",
+   "vol": "423K"
   },
   {
    "t": "TII",
    "n": "Titan Mining Corporation",
-   "pct": 32.84,
-   "price": "$1.78",
-   "vol": "572K"
+   "pct": 31.34,
+   "price": "$1.76",
+   "vol": "723K"
   },
   {
-   "t": "MRNO",
-   "n": "Murano Global Investments Plc",
-   "pct": 30.1,
-   "price": "$0.19",
-   "vol": "72.51M"
+   "t": "CNDT",
+   "n": "Conduent Incorporated",
+   "pct": 29.3,
+   "price": "$1.00",
+   "vol": "8.20M"
   },
   {
    "t": "BRLS",
    "n": "Borealis Foods Inc.",
-   "pct": 29.49,
+   "pct": 28.85,
    "price": "$1.01",
-   "vol": "6.44M"
-  },
-  {
-   "t": "BODI",
-   "n": "The Beachbody Company, Inc.",
-   "pct": 28.75,
-   "price": "$2.53",
-   "vol": "859K"
+   "vol": "6.65M"
   },
   {
    "t": "GPRO",
    "n": "GoPro, Inc.",
-   "pct": 25.39,
-   "price": "$0.89",
-   "vol": "70.60M"
+   "pct": 28.1,
+   "price": "$0.91",
+   "vol": "97.39M"
   },
   {
    "t": "TMDE",
    "n": "TMD Energy Limited",
-   "pct": 24.97,
-   "price": "$0.60",
-   "vol": "30.50M"
-  },
-  {
-   "t": "CRML",
-   "n": "Critical Metals Corp.",
-   "pct": 24.49,
-   "price": "$3.66",
-   "vol": "42.56M"
+   "pct": 27.79,
+   "price": "$0.61",
+   "vol": "30.76M"
   },
   {
    "t": "NSPR",
    "n": "InspireMD, Inc.",
-   "pct": 23.02,
+   "pct": 27.45,
    "price": "$0.52",
    "vol": "52.24M"
   },
   {
+   "t": "BODI",
+   "n": "The Beachbody Company, Inc.",
+   "pct": 25.7,
+   "price": "$2.47",
+   "vol": "1.05M"
+  },
+  {
+   "t": "XCUR",
+   "n": "Exicure, Inc.",
+   "pct": 24.57,
+   "price": "$2.18",
+   "vol": "251K"
+  },
+  {
    "t": "AZIO",
    "n": "AZIO AI Holdings, Inc.",
-   "pct": 20.93,
-   "price": "$0.38",
-   "vol": "24.90M"
+   "pct": 24.24,
+   "price": "$0.39",
+   "vol": "25.51M"
   },
   {
-   "t": "MYND",
-   "n": "Mynd.ai, Inc.",
-   "pct": 20.74,
-   "price": "$1.63",
-   "vol": "406K"
-  },
-  {
-   "t": "CBRZ",
-   "n": "Tradr 2X Short CBRS Daily ETF",
-   "pct": 19.22,
-   "price": "$7.69",
-   "vol": "735K"
+   "t": "MRNO",
+   "n": "Murano Global Investments Plc",
+   "pct": 24.2,
+   "price": "$0.19",
+   "vol": "77.48M"
   },
   {
    "t": "EHGO",
    "n": "Eshallgo International Inc",
-   "pct": 17.2,
-   "price": "$4.02",
+   "pct": 23.03,
+   "price": "$4.22",
    "vol": "13.55M"
+  },
+  {
+   "t": "CRML",
+   "n": "Critical Metals Corp.",
+   "pct": 20.58,
+   "price": "$3.55",
+   "vol": "42.56M"
+  },
+  {
+   "t": "MYND",
+   "n": "Mynd.ai, Inc.",
+   "pct": 17.78,
+   "price": "$1.59",
+   "vol": "406K"
   },
   {
    "t": "SDOT",
    "n": "Sadot Group Inc.",
-   "pct": 16.67,
-   "price": "$1.26",
+   "pct": 17.59,
+   "price": "$1.27",
    "vol": "2.87M"
+  },
+  {
+   "t": "CBRZ",
+   "n": "Tradr 2X Short CBRS Daily ETF",
+   "pct": 16.2,
+   "price": "$7.50",
+   "vol": "735K"
   },
   {
    "t": "ANVS",
    "n": "Annovis Bio, Inc.",
-   "pct": 15.79,
-   "price": "$1.98",
+   "pct": 14.62,
+   "price": "$1.96",
    "vol": "1.81M"
   },
   {
    "t": "NFE",
    "n": "New Fortress Energy Inc.",
-   "pct": 11.42,
-   "price": "$4.88",
+   "pct": 11.19,
+   "price": "$4.87",
    "vol": "429K"
   }
  ]
