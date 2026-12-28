@@ -25,9 +25,16 @@
   {
    "t": "CTW",
    "n": "CTW Cayman",
-   "pct": 64.71,
-   "price": "$1.68",
+   "pct": 72.55,
+   "price": "$1.76",
    "vol": "8.83M"
+  },
+  {
+   "t": "CRMX",
+   "n": "Tradr 2X Long CRML Daily ETF",
+   "pct": 60.05,
+   "price": "$3.025",
+   "vol": "282K"
   },
   {
    "t": "COOT",
@@ -42,13 +49,6 @@
    "pct": 51.15,
    "price": "$2.97",
    "vol": "2.11M"
-  },
-  {
-   "t": "CRMX",
-   "n": "Tradr 2X Long CRML Daily ETF",
-   "pct": 47.25,
-   "price": "$2.945",
-   "vol": "282K"
   },
   {
    "t": "MRNO",
@@ -128,11 +128,11 @@
    "vol": "1.07M"
   },
   {
-   "t": "ENRD",
-   "n": "Einride AB",
-   "pct": 30.67,
-   "price": "$0.3864",
-   "vol": "2.05M"
+   "t": "USGG",
+   "n": "Leverage Shares 2X Long USAR Daily ETF",
+   "pct": 31.13,
+   "price": "$13.69",
+   "vol": "774K"
   },
   {
    "t": "MWG",
@@ -144,37 +144,37 @@
   {
    "t": "NFE",
    "n": "New Fortress Energy Inc.",
-   "pct": 28.65,
-   "price": "$5.635",
+   "pct": 29.79,
+   "price": "$5.685",
    "vol": "990K"
+  },
+  {
+   "t": "ENRD",
+   "n": "Einride AB",
+   "pct": 29.22,
+   "price": "$0.3821",
+   "vol": "2.05M"
   },
   {
    "t": "CNDT",
    "n": "Conduent Incorporated",
-   "pct": 28.53,
-   "price": "$0.9853",
+   "pct": 26.99,
+   "price": "$0.9735",
    "vol": "11.48M"
-  },
-  {
-   "t": "USGG",
-   "n": "Leverage Shares 2X Long USAR Daily ETF",
-   "pct": 28.12,
-   "price": "$13.53",
-   "vol": "774K"
   },
   {
    "t": "CSAI",
    "n": "Cloudastructure, Inc.",
-   "pct": 25.0,
-   "price": "$2.6",
+   "pct": 26.44,
+   "price": "$2.63",
    "vol": "2.87M"
   },
   {
-   "t": "CRML",
-   "n": "Critical Metals Corp.",
-   "pct": 23.13,
-   "price": "$3.62",
-   "vol": "70.78M"
+   "t": "SDOT",
+   "n": "Sadot Group Inc.",
+   "pct": 25.93,
+   "price": "$1.36",
+   "vol": "2.87M"
   },
   {
    "t": "VEEE",
@@ -186,30 +186,30 @@
   {
    "t": "EHGO",
    "n": "Eshallgo International Inc",
-   "pct": 22.16,
-   "price": "$4.19",
+   "pct": 21.57,
+   "price": "$4.17",
    "vol": "17.29M"
+  },
+  {
+   "t": "CRML",
+   "n": "Critical Metals Corp.",
+   "pct": 20.75,
+   "price": "$3.55",
+   "vol": "70.78M"
   },
   {
    "t": "MYND",
    "n": "Mynd.ai, Inc.",
-   "pct": 17.04,
-   "price": "$1.58",
+   "pct": 19.63,
+   "price": "$1.615",
    "vol": "406K"
-  },
-  {
-   "t": "SDOT",
-   "n": "Sadot Group Inc.",
-   "pct": 16.67,
-   "price": "$1.26",
-   "vol": "2.87M"
   },
   {
    "t": "CAN",
    "n": "Canaan Inc.",
-   "pct": 14.69,
-   "price": "$2.03",
-   "vol": "1.07M"
+   "pct": 15.71,
+   "price": "$2.06",
+   "vol": "1.36M"
   },
   {
    "t": "CBRZ",
@@ -221,9 +221,9 @@
   {
    "t": "XCUR",
    "n": "Exicure, Inc.",
-   "pct": 11.43,
+   "pct": 11.11,
    "price": "$1.95",
-   "vol": "316K"
+   "vol": "317K"
   }
  ]
 }
