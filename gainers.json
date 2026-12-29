@@ -4,128 +4,128 @@
   {
    "t": "SEED",
    "n": "Origin Agritech Limited",
-   "pct": 164.91,
-   "price": "$1.08",
-   "vol": "179.45M"
-  },
-  {
-   "t": "RMSG",
-   "n": "Real Messenger Corporation",
-   "pct": 101.11,
-   "price": "$0.18",
-   "vol": "601.99M"
+   "pct": 153.82,
+   "price": "$1.03",
+   "vol": "180.24M"
   },
   {
    "t": "WTF",
    "n": "Waton Financial Limited",
-   "pct": 93.95,
-   "price": "$1.41",
-   "vol": "9.49M"
+   "pct": 113.2,
+   "price": "$1.55",
+   "vol": "11.33M"
+  },
+  {
+   "t": "RMSG",
+   "n": "Real Messenger Corporation",
+   "pct": 102.11,
+   "price": "$0.18",
+   "vol": "604.23M"
   },
   {
    "t": "AUC",
    "n": "ATIF Holdings Limited",
-   "pct": 73.47,
-   "price": "$2.55",
-   "vol": "4.30M"
+   "pct": 78.23,
+   "price": "$2.62",
+   "vol": "4.37M"
   },
   {
    "t": "YDDL",
    "n": "One and one Green Technologies. Inc",
    "pct": 70.0,
    "price": "$1.36",
-   "vol": "42.55M"
+   "vol": "42.67M"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 59.55,
-   "price": "$0.67",
-   "vol": "12.45M"
+   "pct": 62.38,
+   "price": "$0.68",
+   "vol": "12.54M"
   },
   {
    "t": "SNTI",
    "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 56.78,
-   "price": "$1.85",
-   "vol": "32.63M"
-  },
-  {
-   "t": "YRD",
-   "n": "Yiren Digital Ltd.",
-   "pct": 49.42,
-   "price": "$0.45",
-   "vol": "13.14M"
+   "pct": 55.93,
+   "price": "$1.84",
+   "vol": "32.79M"
   },
   {
    "t": "CSAI",
    "n": "Cloudastructure, Inc.",
-   "pct": 47.67,
-   "price": "$3.81",
-   "vol": "4.01M"
-  },
-  {
-   "t": "BXBL",
-   "n": "Boxabl Inc.",
-   "pct": 47.57,
-   "price": "$0.72",
-   "vol": "2.22M"
-  },
-  {
-   "t": "FOFO",
-   "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 41.68,
-   "price": "$0.14",
-   "vol": "271.18M"
-  },
-  {
-   "t": "LNKS",
-   "n": "Linkers Industries Limited",
-   "pct": 38.69,
-   "price": "$0.86",
-   "vol": "511K"
-  },
-  {
-   "t": "RFL",
-   "n": "Rafael Holdings, Inc.",
-   "pct": 37.61,
-   "price": "$1.61",
-   "vol": "2.29M"
+   "pct": 55.04,
+   "price": "$4.00",
+   "vol": "4.71M"
   },
   {
    "t": "OWLS",
    "n": "Obook Holdings Inc.",
-   "pct": 37.5,
-   "price": "$0.55",
-   "vol": "393K"
+   "pct": 54.93,
+   "price": "$0.62",
+   "vol": "1.40M"
   },
   {
-   "t": "CRMX",
-   "n": "Tradr 2X Long CRML Daily ETF",
-   "pct": 37.18,
-   "price": "$3.80",
-   "vol": "4.37M"
+   "t": "YRD",
+   "n": "Yiren Digital Ltd.",
+   "pct": 52.87,
+   "price": "$0.46",
+   "vol": "13.18M"
+  },
+  {
+   "t": "BXBL",
+   "n": "Boxabl Inc.",
+   "pct": 49.76,
+   "price": "$0.73",
+   "vol": "2.30M"
+  },
+  {
+   "t": "FOFO",
+   "n": "Hang Feng Technology Innovation Co., Ltd.",
+   "pct": 38.42,
+   "price": "$0.14",
+   "vol": "272.98M"
+  },
+  {
+   "t": "RFL",
+   "n": "Rafael Holdings, Inc.",
+   "pct": 35.04,
+   "price": "$1.58",
+   "vol": "2.35M"
   },
   {
    "t": "VAI",
    "n": "Valor Energy Inc.",
-   "pct": 36.73,
-   "price": "$3.76",
-   "vol": "1.35M"
+   "pct": 34.55,
+   "price": "$3.70",
+   "vol": "1.36M"
   },
   {
    "t": "CNTY",
    "n": "Century Casinos, Inc.",
-   "pct": 35.67,
+   "pct": 34.5,
    "price": "$0.62",
-   "vol": "420K"
+   "vol": "433K"
+  },
+  {
+   "t": "LNKS",
+   "n": "Linkers Industries Limited",
+   "pct": 33.84,
+   "price": "$0.83",
+   "vol": "520K"
+  },
+  {
+   "t": "SGLY",
+   "n": "Compower Ltd.",
+   "pct": 32.73,
+   "price": "$6.63",
+   "vol": "12.66M"
   },
   {
    "t": "SUNE",
    "n": "SUNation Energy Inc.",
-   "pct": 32.52,
+   "pct": 32.61,
    "price": "$0.89",
-   "vol": "628K"
+   "vol": "642K"
   },
   {
    "t": "TAOP",
@@ -142,18 +142,18 @@
    "vol": "16.78M"
   },
   {
-   "t": "POAS",
-   "n": "Phaos Technology Holdings (Cayman) Limited",
-   "pct": 29.9,
-   "price": "$1.02",
-   "vol": "7.51M"
+   "t": "CRMX",
+   "n": "Tradr 2X Long CRML Daily ETF",
+   "pct": 31.41,
+   "price": "$3.64",
+   "vol": "4.55M"
   },
   {
-   "t": "SGLY",
-   "n": "Compower Ltd.",
-   "pct": 29.67,
-   "price": "$6.60",
-   "vol": "12.77M"
+   "t": "NFE",
+   "n": "New Fortress Energy Inc.",
+   "pct": 31.21,
+   "price": "$7.30",
+   "vol": "1.16M"
   },
   {
    "t": "HUHU",
@@ -163,18 +163,11 @@
    "vol": "51.59M"
   },
   {
-   "t": "NFE",
-   "n": "New Fortress Energy Inc.",
-   "pct": 28.78,
-   "price": "$7.16",
-   "vol": "1.07M"
-  },
-  {
-   "t": "JEM",
-   "n": "707 Cayman Holdings Limited",
-   "pct": 28.23,
-   "price": "$6.35",
-   "vol": "1.25M"
+   "t": "POAS",
+   "n": "Phaos Technology Holdings (Cayman) Limited",
+   "pct": 27.36,
+   "price": "$1.00",
+   "vol": "7.57M"
   },
   {
    "t": "SLND",
@@ -184,18 +177,18 @@
    "vol": "19.86M"
   },
   {
+   "t": "JEM",
+   "n": "707 Cayman Holdings Limited",
+   "pct": 25.09,
+   "price": "$6.19",
+   "vol": "1.25M"
+  },
+  {
    "t": "SAGT",
    "n": "Sagtec Global Limited",
    "pct": 24.66,
    "price": "$1.09",
-   "vol": "6.22M"
-  },
-  {
-   "t": "DWTX",
-   "n": "Dogwood Therapeutics, Inc.",
-   "pct": 22.65,
-   "price": "$0.56",
-   "vol": "264K"
+   "vol": "6.26M"
   },
   {
    "t": "IONL",
@@ -212,18 +205,18 @@
    "vol": "594K"
   },
   {
-   "t": "CLDI",
-   "n": "Calidi Biotherapeutics, Inc.",
-   "pct": 20.79,
-   "price": "$1.22",
-   "vol": "396K"
+   "t": "DWTX",
+   "n": "Dogwood Therapeutics, Inc.",
+   "pct": 20.67,
+   "price": "$0.56",
+   "vol": "264K"
   },
   {
-   "t": "JUNS",
-   "n": "Jupiter Neurosciences, Inc.",
-   "pct": 20.16,
-   "price": "$4.47",
-   "vol": "3.97M"
+   "t": "UP",
+   "n": "Wheels Up Experience Inc.",
+   "pct": 20.67,
+   "price": "$1.81",
+   "vol": "642K"
   },
   {
    "t": "IONX",
@@ -233,11 +226,11 @@
    "vol": "6.12M"
   },
   {
-   "t": "NCT",
-   "n": "Intercont (Cayman) Limited",
-   "pct": 18.76,
-   "price": "$10.00",
-   "vol": "418K"
+   "t": "JUNS",
+   "n": "Jupiter Neurosciences, Inc.",
+   "pct": 19.35,
+   "price": "$4.44",
+   "vol": "4.15M"
   },
   {
    "t": "GEMI",
@@ -247,6 +240,13 @@
    "vol": "8.12M"
   },
   {
+   "t": "NCT",
+   "n": "Intercont (Cayman) Limited",
+   "pct": 18.03,
+   "price": "$9.95",
+   "vol": "639K"
+  },
+  {
    "t": "CYPH",
    "n": "Cypherpunk Technologies Inc.",
    "pct": 17.84,
@@ -254,46 +254,32 @@
    "vol": "1.59M"
   },
   {
-   "t": "CRML",
-   "n": "Critical Metals Corp.",
-   "pct": 17.71,
-   "price": "$4.12",
-   "vol": "71.02M"
+   "t": "CLDI",
+   "n": "Calidi Biotherapeutics, Inc.",
+   "pct": 17.82,
+   "price": "$1.19",
+   "vol": "441K"
   },
   {
-   "t": "UP",
-   "n": "Wheels Up Experience Inc.",
-   "pct": 17.33,
-   "price": "$1.76",
-   "vol": "599K"
+   "t": "CRML",
+   "n": "Critical Metals Corp.",
+   "pct": 16.67,
+   "price": "$4.10",
+   "vol": "71.02M"
   },
   {
    "t": "MOBX",
    "n": "Mobix Labs, Inc.",
-   "pct": 16.67,
-   "price": "$1.30",
+   "pct": 15.23,
+   "price": "$1.28",
    "vol": "5.70M"
   },
   {
    "t": "BDAI",
    "n": "Biddance AI Systems, Inc.",
-   "pct": 14.11,
-   "price": "$2.75",
+   "pct": 14.52,
+   "price": "$2.76",
    "vol": "8.89M"
-  },
-  {
-   "t": "CLRO",
-   "n": "ClearOne, Inc.",
-   "pct": 11.38,
-   "price": "$4.31",
-   "vol": "562K"
-  },
-  {
-   "t": "GRML",
-   "n": "Greenland Mines Ltd",
-   "pct": 10.84,
-   "price": "$4.50",
-   "vol": "2.97M"
   }
  ]
 }
