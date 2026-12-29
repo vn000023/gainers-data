@@ -4,58 +4,65 @@
   {
    "t": "SEED",
    "n": "Origin Agritech Limited",
-   "pct": 176.0,
-   "price": "$1.12",
-   "vol": "165.66M"
+   "pct": 171.07,
+   "price": "$1.10",
+   "vol": "170.69M"
   },
   {
    "t": "RMSG",
    "n": "Real Messenger Corporation",
-   "pct": 100.56,
+   "pct": 99.33,
    "price": "$0.18",
-   "vol": "532.91M"
+   "vol": "549.72M"
   },
   {
    "t": "YDDL",
    "n": "One and one Green Technologies. Inc",
-   "pct": 68.29,
-   "price": "$1.35",
-   "vol": "38.00M"
+   "pct": 70.0,
+   "price": "$1.36",
+   "vol": "39.75M"
   },
   {
    "t": "AUC",
    "n": "ATIF Holdings Limited",
-   "pct": 63.7,
-   "price": "$2.39",
-   "vol": "3.35M"
+   "pct": 65.31,
+   "price": "$2.43",
+   "vol": "3.51M"
+  },
+  {
+   "t": "YRD",
+   "n": "Yiren Digital Ltd.",
+   "pct": 57.1,
+   "price": "$0.47",
+   "vol": "12.11M"
   },
   {
    "t": "SNTI",
    "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 50.85,
-   "price": "$1.78",
-   "vol": "28.94M"
+   "pct": 51.69,
+   "price": "$1.79",
+   "vol": "29.99M"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 47.48,
+   "pct": 47.55,
    "price": "$0.62",
-   "vol": "10.34M"
+   "vol": "10.77M"
   },
   {
-   "t": "FOFO",
-   "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 46.63,
-   "price": "$0.15",
-   "vol": "208.85M"
+   "t": "BXBL",
+   "n": "Boxabl Inc.",
+   "pct": 47.1,
+   "price": "$0.72",
+   "vol": "1.26M"
   },
   {
-   "t": "SGLY",
-   "n": "Compower Ltd.",
-   "pct": 43.14,
-   "price": "$7.15",
-   "vol": "10.94M"
+   "t": "WTF",
+   "n": "Waton Financial Limited",
+   "pct": 45.12,
+   "price": "$1.06",
+   "vol": "2.64M"
   },
   {
    "t": "CRMX",
@@ -65,53 +72,67 @@
    "vol": "4.08M"
   },
   {
-   "t": "VAI",
-   "n": "Valor Energy Inc.",
-   "pct": 38.1,
-   "price": "$3.86",
-   "vol": "944K"
-  },
-  {
-   "t": "YRD",
-   "n": "Yiren Digital Ltd.",
-   "pct": 36.12,
-   "price": "$0.41",
-   "vol": "10.84M"
-  },
-  {
    "t": "RFL",
    "n": "Rafael Holdings, Inc.",
-   "pct": 35.9,
-   "price": "$1.59",
-   "vol": "1.75M"
+   "pct": 40.6,
+   "price": "$1.65",
+   "vol": "1.91M"
+  },
+  {
+   "t": "FOFO",
+   "n": "Hang Feng Technology Innovation Co., Ltd.",
+   "pct": 39.21,
+   "price": "$0.14",
+   "vol": "246.25M"
+  },
+  {
+   "t": "VAI",
+   "n": "Valor Energy Inc.",
+   "pct": 37.09,
+   "price": "$3.77",
+   "vol": "1.11M"
   },
   {
    "t": "TAOP",
    "n": "Taoping Inc.",
-   "pct": 35.41,
-   "price": "$0.27",
-   "vol": "60.77M"
+   "pct": 36.8,
+   "price": "$0.28",
+   "vol": "62.73M"
+  },
+  {
+   "t": "SGLY",
+   "n": "Compower Ltd.",
+   "pct": 33.4,
+   "price": "$6.79",
+   "vol": "12.03M"
+  },
+  {
+   "t": "CSAI",
+   "n": "Cloudastructure, Inc.",
+   "pct": 32.56,
+   "price": "$3.42",
+   "vol": "2.54M"
   },
   {
    "t": "SUNE",
    "n": "SUNation Energy Inc.",
-   "pct": 34.25,
-   "price": "$0.90",
-   "vol": "501K"
+   "pct": 31.32,
+   "price": "$0.88",
+   "vol": "545K"
   },
   {
-   "t": "WTF",
-   "n": "Waton Financial Limited",
-   "pct": 33.01,
-   "price": "$0.97",
-   "vol": "961K"
+   "t": "HUHU",
+   "n": "HUHUTECH International Group Inc.",
+   "pct": 28.86,
+   "price": "$0.17",
+   "vol": "46.20M"
   },
   {
-   "t": "BXBL",
-   "n": "Boxabl Inc.",
-   "pct": 31.27,
-   "price": "$0.64",
-   "vol": "707K"
+   "t": "SLND",
+   "n": "Southland Holdings, Inc.",
+   "pct": 27.21,
+   "price": "$0.54",
+   "vol": "19.86M"
   },
   {
    "t": "UP",
@@ -119,13 +140,6 @@
    "pct": 26.0,
    "price": "$1.89",
    "vol": "437K"
-  },
-  {
-   "t": "CSAI",
-   "n": "Cloudastructure, Inc.",
-   "pct": 24.71,
-   "price": "$3.18",
-   "vol": "2.04M"
   },
   {
    "t": "IONL",
@@ -200,23 +214,23 @@
   {
    "t": "BDAI",
    "n": "Biddance AI Systems, Inc.",
-   "pct": 14.52,
-   "price": "$2.76",
+   "pct": 12.03,
+   "price": "$2.70",
    "vol": "8.52M"
   },
   {
    "t": "CLRO",
    "n": "ClearOne, Inc.",
-   "pct": 13.66,
-   "price": "$4.41",
+   "pct": 11.38,
+   "price": "$4.31",
    "vol": "562K"
   },
   {
    "t": "GRML",
    "n": "Greenland Mines Ltd",
-   "pct": 12.59,
-   "price": "$4.56",
-   "vol": "1.81M"
+   "pct": 10.1,
+   "price": "$4.47",
+   "vol": "2.77M"
   }
  ]
 }
