@@ -4,93 +4,100 @@
   {
    "t": "SEED",
    "n": "Origin Agritech Limited",
-   "pct": 161.21,
-   "price": "$1.06",
-   "vol": "178.62M"
+   "pct": 164.91,
+   "price": "$1.08",
+   "vol": "179.45M"
   },
   {
    "t": "RMSG",
    "n": "Real Messenger Corporation",
-   "pct": 102.33,
+   "pct": 101.11,
    "price": "$0.18",
-   "vol": "593.66M"
-  },
-  {
-   "t": "AUC",
-   "n": "ATIF Holdings Limited",
-   "pct": 75.51,
-   "price": "$2.58",
-   "vol": "4.23M"
+   "vol": "601.99M"
   },
   {
    "t": "WTF",
    "n": "Waton Financial Limited",
-   "pct": 75.38,
-   "price": "$1.28",
-   "vol": "7.77M"
+   "pct": 93.95,
+   "price": "$1.41",
+   "vol": "9.49M"
+  },
+  {
+   "t": "AUC",
+   "n": "ATIF Holdings Limited",
+   "pct": 73.47,
+   "price": "$2.55",
+   "vol": "4.30M"
   },
   {
    "t": "YDDL",
    "n": "One and one Green Technologies. Inc",
-   "pct": 71.25,
-   "price": "$1.37",
-   "vol": "42.32M"
+   "pct": 70.0,
+   "price": "$1.36",
+   "vol": "42.55M"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 60.24,
+   "pct": 59.55,
    "price": "$0.67",
-   "vol": "12.36M"
+   "vol": "12.45M"
   },
   {
    "t": "SNTI",
    "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 57.63,
-   "price": "$1.86",
-   "vol": "32.38M"
+   "pct": 56.78,
+   "price": "$1.85",
+   "vol": "32.63M"
   },
   {
    "t": "YRD",
    "n": "Yiren Digital Ltd.",
-   "pct": 48.85,
+   "pct": 49.42,
    "price": "$0.45",
-   "vol": "13.09M"
-  },
-  {
-   "t": "BXBL",
-   "n": "Boxabl Inc.",
-   "pct": 42.86,
-   "price": "$0.70",
-   "vol": "2.11M"
-  },
-  {
-   "t": "LNKS",
-   "n": "Linkers Industries Limited",
-   "pct": 40.01,
-   "price": "$0.87",
-   "vol": "505K"
+   "vol": "13.14M"
   },
   {
    "t": "CSAI",
    "n": "Cloudastructure, Inc.",
-   "pct": 39.53,
-   "price": "$3.60",
-   "vol": "3.88M"
+   "pct": 47.67,
+   "price": "$3.81",
+   "vol": "4.01M"
   },
   {
-   "t": "RFL",
-   "n": "Rafael Holdings, Inc.",
-   "pct": 39.32,
-   "price": "$1.63",
-   "vol": "2.26M"
+   "t": "BXBL",
+   "n": "Boxabl Inc.",
+   "pct": 47.57,
+   "price": "$0.72",
+   "vol": "2.22M"
   },
   {
    "t": "FOFO",
    "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 37.62,
+   "pct": 41.68,
    "price": "$0.14",
-   "vol": "269.50M"
+   "vol": "271.18M"
+  },
+  {
+   "t": "LNKS",
+   "n": "Linkers Industries Limited",
+   "pct": 38.69,
+   "price": "$0.86",
+   "vol": "511K"
+  },
+  {
+   "t": "RFL",
+   "n": "Rafael Holdings, Inc.",
+   "pct": 37.61,
+   "price": "$1.61",
+   "vol": "2.29M"
+  },
+  {
+   "t": "OWLS",
+   "n": "Obook Holdings Inc.",
+   "pct": 37.5,
+   "price": "$0.55",
+   "vol": "393K"
   },
   {
    "t": "CRMX",
@@ -100,32 +107,18 @@
    "vol": "4.37M"
   },
   {
-   "t": "TAOP",
-   "n": "Taoping Inc.",
-   "pct": 35.96,
-   "price": "$0.27",
-   "vol": "64.91M"
+   "t": "VAI",
+   "n": "Valor Energy Inc.",
+   "pct": 36.73,
+   "price": "$3.76",
+   "vol": "1.35M"
   },
   {
    "t": "CNTY",
    "n": "Century Casinos, Inc.",
    "pct": 35.67,
    "price": "$0.62",
-   "vol": "403K"
-  },
-  {
-   "t": "VAI",
-   "n": "Valor Energy Inc.",
-   "pct": 35.64,
-   "price": "$3.73",
-   "vol": "1.34M"
-  },
-  {
-   "t": "SGLY",
-   "n": "Compower Ltd.",
-   "pct": 35.56,
-   "price": "$6.90",
-   "vol": "12.64M"
+   "vol": "420K"
   },
   {
    "t": "SUNE",
@@ -133,6 +126,13 @@
    "pct": 32.52,
    "price": "$0.89",
    "vol": "628K"
+  },
+  {
+   "t": "TAOP",
+   "n": "Taoping Inc.",
+   "pct": 32.32,
+   "price": "$0.27",
+   "vol": "65.09M"
   },
   {
    "t": "WHLR",
@@ -149,6 +149,13 @@
    "vol": "7.51M"
   },
   {
+   "t": "SGLY",
+   "n": "Compower Ltd.",
+   "pct": 29.67,
+   "price": "$6.60",
+   "vol": "12.77M"
+  },
+  {
    "t": "HUHU",
    "n": "HUHUTECH International Group Inc.",
    "pct": 29.31,
@@ -158,9 +165,9 @@
   {
    "t": "NFE",
    "n": "New Fortress Energy Inc.",
-   "pct": 29.14,
-   "price": "$7.18",
-   "vol": "973K"
+   "pct": 28.78,
+   "price": "$7.16",
+   "vol": "1.07M"
   },
   {
    "t": "JEM",
@@ -226,6 +233,13 @@
    "vol": "6.12M"
   },
   {
+   "t": "NCT",
+   "n": "Intercont (Cayman) Limited",
+   "pct": 18.76,
+   "price": "$10.00",
+   "vol": "418K"
+  },
+  {
    "t": "GEMI",
    "n": "Gemini Space Station, Inc.",
    "pct": 18.35,
@@ -261,17 +275,10 @@
    "vol": "5.70M"
   },
   {
-   "t": "NCT",
-   "n": "Intercont (Cayman) Limited",
-   "pct": 15.08,
-   "price": "$9.69",
-   "vol": "418K"
-  },
-  {
    "t": "BDAI",
    "n": "Biddance AI Systems, Inc.",
-   "pct": 14.52,
-   "price": "$2.76",
+   "pct": 14.11,
+   "price": "$2.75",
    "vol": "8.89M"
   },
   {
@@ -284,9 +291,9 @@
   {
    "t": "GRML",
    "n": "Greenland Mines Ltd",
-   "pct": 10.18,
-   "price": "$4.47",
-   "vol": "2.87M"
+   "pct": 10.84,
+   "price": "$4.50",
+   "vol": "2.97M"
   }
  ]
 }
