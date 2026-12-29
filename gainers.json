@@ -4,114 +4,128 @@
   {
    "t": "SEED",
    "n": "Origin Agritech Limited",
-   "pct": 153.82,
-   "price": "$1.03",
-   "vol": "180.24M"
+   "pct": 146.43,
+   "price": "$1.00",
+   "vol": "181.22M"
   },
   {
    "t": "WTF",
    "n": "Waton Financial Limited",
-   "pct": 113.2,
-   "price": "$1.55",
-   "vol": "11.33M"
+   "pct": 114.58,
+   "price": "$1.56",
+   "vol": "14.80M"
   },
   {
    "t": "RMSG",
    "n": "Real Messenger Corporation",
-   "pct": 102.11,
+   "pct": 101.33,
    "price": "$0.18",
-   "vol": "604.23M"
+   "vol": "606.62M"
   },
   {
    "t": "AUC",
    "n": "ATIF Holdings Limited",
-   "pct": 78.23,
-   "price": "$2.62",
-   "vol": "4.37M"
+   "pct": 80.95,
+   "price": "$2.66",
+   "vol": "4.48M"
   },
   {
    "t": "YDDL",
    "n": "One and one Green Technologies. Inc",
-   "pct": 70.0,
-   "price": "$1.36",
-   "vol": "42.67M"
+   "pct": 72.5,
+   "price": "$1.38",
+   "vol": "42.79M"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 62.38,
+   "pct": 62.19,
    "price": "$0.68",
-   "vol": "12.54M"
-  },
-  {
-   "t": "SNTI",
-   "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 55.93,
-   "price": "$1.84",
-   "vol": "32.79M"
+   "vol": "12.64M"
   },
   {
    "t": "CSAI",
    "n": "Cloudastructure, Inc.",
-   "pct": 55.04,
-   "price": "$4.00",
-   "vol": "4.71M"
-  },
-  {
-   "t": "OWLS",
-   "n": "Obook Holdings Inc.",
-   "pct": 54.93,
-   "price": "$0.62",
-   "vol": "1.40M"
-  },
-  {
-   "t": "YRD",
-   "n": "Yiren Digital Ltd.",
-   "pct": 52.87,
-   "price": "$0.46",
-   "vol": "13.18M"
+   "pct": 60.85,
+   "price": "$4.15",
+   "vol": "4.97M"
   },
   {
    "t": "BXBL",
    "n": "Boxabl Inc.",
-   "pct": 49.76,
-   "price": "$0.73",
-   "vol": "2.30M"
+   "pct": 50.59,
+   "price": "$0.74",
+   "vol": "2.52M"
   },
   {
-   "t": "FOFO",
-   "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 38.42,
-   "price": "$0.14",
-   "vol": "272.98M"
+   "t": "YRD",
+   "n": "Yiren Digital Ltd.",
+   "pct": 50.55,
+   "price": "$0.45",
+   "vol": "13.21M"
+  },
+  {
+   "t": "SNTI",
+   "n": "Senti Biosciences Holdings, Inc.",
+   "pct": 50.0,
+   "price": "$1.77",
+   "vol": "33.11M"
+  },
+  {
+   "t": "OWLS",
+   "n": "Obook Holdings Inc.",
+   "pct": 49.95,
+   "price": "$0.60",
+   "vol": "1.91M"
+  },
+  {
+   "t": "NFE",
+   "n": "New Fortress Energy Inc.",
+   "pct": 39.57,
+   "price": "$7.76",
+   "vol": "1.27M"
   },
   {
    "t": "RFL",
    "n": "Rafael Holdings, Inc.",
-   "pct": 35.04,
-   "price": "$1.58",
-   "vol": "2.35M"
+   "pct": 36.75,
+   "price": "$1.60",
+   "vol": "2.37M"
   },
   {
-   "t": "VAI",
-   "n": "Valor Energy Inc.",
-   "pct": 34.55,
-   "price": "$3.70",
-   "vol": "1.36M"
+   "t": "FOFO",
+   "n": "Hang Feng Technology Innovation Co., Ltd.",
+   "pct": 36.73,
+   "price": "$0.14",
+   "vol": "273.93M"
   },
   {
    "t": "CNTY",
    "n": "Century Casinos, Inc.",
-   "pct": 34.5,
+   "pct": 36.06,
    "price": "$0.62",
-   "vol": "433K"
+   "vol": "468K"
   },
   {
-   "t": "LNKS",
-   "n": "Linkers Industries Limited",
-   "pct": 33.84,
-   "price": "$0.83",
-   "vol": "520K"
+   "t": "YAAS",
+   "n": "Youxin Technology Ltd",
+   "pct": 34.33,
+   "price": "$5.40",
+   "vol": "254K"
+  },
+  {
+   "t": "VAI",
+   "n": "Valor Energy Inc.",
+   "pct": 34.18,
+   "price": "$3.69",
+   "vol": "1.36M"
+  },
+  {
+   "t": "UP",
+   "n": "Wheels Up Experience Inc.",
+   "pct": 33.56,
+   "price": "$1.95",
+   "vol": "693K"
   },
   {
    "t": "SGLY",
@@ -128,13 +142,6 @@
    "vol": "642K"
   },
   {
-   "t": "TAOP",
-   "n": "Taoping Inc.",
-   "pct": 32.32,
-   "price": "$0.27",
-   "vol": "65.09M"
-  },
-  {
    "t": "WHLR",
    "n": "Wheeler Real Estate Investment Trust, Inc.",
    "pct": 32.18,
@@ -149,11 +156,18 @@
    "vol": "4.55M"
   },
   {
-   "t": "NFE",
-   "n": "New Fortress Energy Inc.",
-   "pct": 31.21,
-   "price": "$7.30",
-   "vol": "1.16M"
+   "t": "LNKS",
+   "n": "Linkers Industries Limited",
+   "pct": 30.62,
+   "price": "$0.81",
+   "vol": "552K"
+  },
+  {
+   "t": "TAOP",
+   "n": "Taoping Inc.",
+   "pct": 30.48,
+   "price": "$0.26",
+   "vol": "65.62M"
   },
   {
    "t": "HUHU",
@@ -210,13 +224,6 @@
    "pct": 20.67,
    "price": "$0.56",
    "vol": "264K"
-  },
-  {
-   "t": "UP",
-   "n": "Wheels Up Experience Inc.",
-   "pct": 20.67,
-   "price": "$1.81",
-   "vol": "642K"
   },
   {
    "t": "IONX",
