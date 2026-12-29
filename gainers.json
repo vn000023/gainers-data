@@ -4,72 +4,58 @@
   {
    "t": "SEED",
    "n": "Origin Agritech Limited",
-   "pct": 168.61,
-   "price": "$1.09",
-   "vol": "174.60M"
+   "pct": 161.21,
+   "price": "$1.06",
+   "vol": "175.51M"
   },
   {
    "t": "RMSG",
    "n": "Real Messenger Corporation",
-   "pct": 101.78,
+   "pct": 103.44,
    "price": "$0.18",
-   "vol": "573.81M"
+   "vol": "579.96M"
   },
   {
    "t": "AUC",
    "n": "ATIF Holdings Limited",
    "pct": 72.11,
    "price": "$2.53",
-   "vol": "3.69M"
+   "vol": "3.77M"
   },
   {
    "t": "WTF",
    "n": "Waton Financial Limited",
-   "pct": 70.56,
-   "price": "$1.24",
-   "vol": "4.12M"
+   "pct": 69.19,
+   "price": "$1.23",
+   "vol": "4.97M"
   },
   {
    "t": "YDDL",
    "n": "One and one Green Technologies. Inc",
-   "pct": 70.0,
-   "price": "$1.36",
-   "vol": "40.95M"
+   "pct": 68.75,
+   "price": "$1.35",
+   "vol": "41.33M"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 54.76,
-   "price": "$0.65",
-   "vol": "11.19M"
-  },
-  {
-   "t": "YRD",
-   "n": "Yiren Digital Ltd.",
-   "pct": 49.58,
-   "price": "$0.45",
-   "vol": "12.84M"
+   "pct": 59.05,
+   "price": "$0.67",
+   "vol": "11.71M"
   },
   {
    "t": "SNTI",
    "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 49.15,
-   "price": "$1.76",
-   "vol": "30.49M"
+   "pct": 52.54,
+   "price": "$1.80",
+   "vol": "30.69M"
   },
   {
-   "t": "VAI",
-   "n": "Valor Energy Inc.",
-   "pct": 43.27,
-   "price": "$3.94",
-   "vol": "1.17M"
-  },
-  {
-   "t": "BXBL",
-   "n": "Boxabl Inc.",
-   "pct": 41.9,
-   "price": "$0.70",
-   "vol": "1.77M"
+   "t": "YRD",
+   "n": "Yiren Digital Ltd.",
+   "pct": 47.99,
+   "price": "$0.45",
+   "vol": "12.88M"
   },
   {
    "t": "CRMX",
@@ -79,46 +65,60 @@
    "vol": "4.08M"
   },
   {
-   "t": "CSAI",
-   "n": "Cloudastructure, Inc.",
-   "pct": 40.31,
-   "price": "$3.62",
-   "vol": "2.92M"
+   "t": "BXBL",
+   "n": "Boxabl Inc.",
+   "pct": 40.04,
+   "price": "$0.69",
+   "vol": "1.85M"
   },
   {
-   "t": "FOFO",
-   "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 38.51,
-   "price": "$0.14",
-   "vol": "255.92M"
+   "t": "VAI",
+   "n": "Valor Energy Inc.",
+   "pct": 39.27,
+   "price": "$3.83",
+   "vol": "1.22M"
+  },
+  {
+   "t": "CSAI",
+   "n": "Cloudastructure, Inc.",
+   "pct": 36.82,
+   "price": "$3.53",
+   "vol": "3.27M"
   },
   {
    "t": "RFL",
    "n": "Rafael Holdings, Inc.",
-   "pct": 37.61,
-   "price": "$1.61",
-   "vol": "2.06M"
+   "pct": 36.75,
+   "price": "$1.60",
+   "vol": "2.17M"
   },
   {
    "t": "TAOP",
    "n": "Taoping Inc.",
-   "pct": 37.4,
-   "price": "$0.28",
-   "vol": "63.49M"
+   "pct": 35.66,
+   "price": "$0.27",
+   "vol": "63.90M"
   },
   {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 37.33,
-   "price": "$6.99",
-   "vol": "12.22M"
+   "pct": 34.58,
+   "price": "$6.85",
+   "vol": "12.25M"
   },
   {
    "t": "CNTY",
    "n": "Century Casinos, Inc.",
-   "pct": 34.35,
+   "pct": 34.31,
    "price": "$0.61",
-   "vol": "261K"
+   "vol": "277K"
+  },
+  {
+   "t": "FOFO",
+   "n": "Hang Feng Technology Innovation Co., Ltd.",
+   "pct": 33.96,
+   "price": "$0.14",
+   "vol": "258.68M"
   },
   {
    "t": "LNKS",
@@ -128,11 +128,18 @@
    "vol": "301K"
   },
   {
+   "t": "WHLR",
+   "n": "Wheeler Real Estate Investment Trust, Inc.",
+   "pct": 31.68,
+   "price": "$0.29",
+   "vol": "14.46M"
+  },
+  {
    "t": "SUNE",
    "n": "SUNation Energy Inc.",
-   "pct": 32.05,
-   "price": "$0.89",
-   "vol": "599K"
+   "pct": 31.01,
+   "price": "$0.88",
+   "vol": "605K"
   },
   {
    "t": "HUHU",
@@ -142,18 +149,18 @@
    "vol": "46.20M"
   },
   {
+   "t": "POAS",
+   "n": "Phaos Technology Holdings (Cayman) Limited",
+   "pct": 28.61,
+   "price": "$1.01",
+   "vol": "7.47M"
+  },
+  {
    "t": "SLND",
    "n": "Southland Holdings, Inc.",
    "pct": 27.21,
    "price": "$0.54",
    "vol": "19.86M"
-  },
-  {
-   "t": "POAS",
-   "n": "Phaos Technology Holdings (Cayman) Limited",
-   "pct": 26.09,
-   "price": "$0.99",
-   "vol": "7.43M"
   },
   {
    "t": "UP",
@@ -217,13 +224,6 @@
    "pct": 19.77,
    "price": "$6.64",
    "vol": "690K"
-  },
-  {
-   "t": "WHLR",
-   "n": "Wheeler Real Estate Investment Trust, Inc.",
-   "pct": 19.35,
-   "price": "$0.26",
-   "vol": "11.25M"
   },
   {
    "t": "GEMI",
