@@ -18,23 +18,23 @@
   {
    "t": "YDDL",
    "n": "One and one Green Technologies. Inc",
-   "pct": 67.5,
-   "price": "$1.34",
-   "vol": "38.14M"
+   "pct": 68.29,
+   "price": "$1.35",
+   "vol": "38.00M"
   },
   {
    "t": "AUC",
    "n": "ATIF Holdings Limited",
-   "pct": 63.27,
-   "price": "$2.40",
-   "vol": "3.36M"
+   "pct": 63.7,
+   "price": "$2.39",
+   "vol": "3.35M"
   },
   {
    "t": "SNTI",
    "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 50.0,
-   "price": "$1.77",
-   "vol": "29.03M"
+   "pct": 50.85,
+   "price": "$1.78",
+   "vol": "28.94M"
   },
   {
    "t": "ENRD",
@@ -51,25 +51,25 @@
    "vol": "208.85M"
   },
   {
-   "t": "VAI",
-   "n": "Valor Energy Inc.",
-   "pct": 41.82,
-   "price": "$3.90",
-   "vol": "951K"
-  },
-  {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 40.86,
-   "price": "$7.17",
-   "vol": "11.10M"
+   "pct": 43.14,
+   "price": "$7.15",
+   "vol": "10.94M"
   },
   {
    "t": "CRMX",
    "n": "Tradr 2X Long CRML Daily ETF",
-   "pct": 38.47,
-   "price": "$3.89",
-   "vol": "2.26M"
+   "pct": 41.88,
+   "price": "$3.93",
+   "vol": "4.08M"
+  },
+  {
+   "t": "VAI",
+   "n": "Valor Energy Inc.",
+   "pct": 38.1,
+   "price": "$3.86",
+   "vol": "944K"
   },
   {
    "t": "YRD",
@@ -79,18 +79,18 @@
    "vol": "10.84M"
   },
   {
+   "t": "RFL",
+   "n": "Rafael Holdings, Inc.",
+   "pct": 35.9,
+   "price": "$1.59",
+   "vol": "1.75M"
+  },
+  {
    "t": "TAOP",
    "n": "Taoping Inc.",
    "pct": 35.41,
    "price": "$0.27",
    "vol": "60.77M"
-  },
-  {
-   "t": "RFL",
-   "n": "Rafael Holdings, Inc.",
-   "pct": 35.04,
-   "price": "$1.58",
-   "vol": "1.76M"
   },
   {
    "t": "SUNE",
@@ -116,113 +116,106 @@
   {
    "t": "UP",
    "n": "Wheels Up Experience Inc.",
-   "pct": 26.71,
-   "price": "$1.85",
-   "vol": "438K"
-  },
-  {
-   "t": "NCPL",
-   "n": "Netcapital Inc.",
-   "pct": 25.68,
-   "price": "$0.56",
-   "vol": "18.27M"
+   "pct": 26.0,
+   "price": "$1.89",
+   "vol": "437K"
   },
   {
    "t": "CSAI",
    "n": "Cloudastructure, Inc.",
-   "pct": 25.31,
-   "price": "$3.23",
-   "vol": "1.92M"
-  },
-  {
-   "t": "NFE",
-   "n": "New Fortress Energy Inc.",
-   "pct": 22.48,
-   "price": "$6.81",
-   "vol": "624K"
-  },
-  {
-   "t": "BODI",
-   "n": "The Beachbody Company, Inc.",
-   "pct": 22.41,
-   "price": "$3.55",
-   "vol": "452K"
-  },
-  {
-   "t": "IONX",
-   "n": "Defiance Daily Target 2X Long IONQ ETF",
-   "pct": 22.39,
-   "price": "$10.55",
-   "vol": "3.72M"
+   "pct": 24.71,
+   "price": "$3.18",
+   "vol": "2.04M"
   },
   {
    "t": "IONL",
    "n": "GraniteShares 2x Long IONQ Daily ETF",
-   "pct": 21.89,
-   "price": "$6.07",
-   "vol": "1.92M"
+   "pct": 22.04,
+   "price": "$6.09",
+   "vol": "3.57M"
   },
   {
-   "t": "CRML",
-   "n": "Critical Metals Corp.",
-   "pct": 20.37,
-   "price": "$4.23",
-   "vol": "47.78M"
-  },
-  {
-   "t": "GEMI",
-   "n": "Gemini Space Station, Inc.",
-   "pct": 19.48,
-   "price": "$1.60",
-   "vol": "6.20M"
-  },
-  {
-   "t": "JUNS",
-   "n": "Jupiter Neurosciences, Inc.",
-   "pct": 18.93,
-   "price": "$4.46",
-   "vol": "3.02M"
-  },
-  {
-   "t": "CYPH",
-   "n": "Cypherpunk Technologies Inc.",
-   "pct": 16.28,
-   "price": "$15.97",
-   "vol": "1.28M"
-  },
-  {
-   "t": "BDAI",
-   "n": "Biddance AI Systems, Inc.",
-   "pct": 15.7,
-   "price": "$2.79",
-   "vol": "8.52M"
+   "t": "BODI",
+   "n": "The Beachbody Company, Inc.",
+   "pct": 21.53,
+   "price": "$3.50",
+   "vol": "594K"
   },
   {
    "t": "SAGT",
    "n": "Sagtec Global Limited",
-   "pct": 15.47,
-   "price": "$1.02",
-   "vol": "5.28M"
+   "pct": 21.23,
+   "price": "$1.06",
+   "vol": "6.03M"
+  },
+  {
+   "t": "CRML",
+   "n": "Critical Metals Corp.",
+   "pct": 20.29,
+   "price": "$4.21",
+   "vol": "61.13M"
+  },
+  {
+   "t": "JUNS",
+   "n": "Jupiter Neurosciences, Inc.",
+   "pct": 20.16,
+   "price": "$4.47",
+   "vol": "3.97M"
+  },
+  {
+   "t": "IONX",
+   "n": "Defiance Daily Target 2X Long IONQ ETF",
+   "pct": 20.14,
+   "price": "$10.38",
+   "vol": "6.12M"
+  },
+  {
+   "t": "NFE",
+   "n": "New Fortress Energy Inc.",
+   "pct": 19.77,
+   "price": "$6.64",
+   "vol": "690K"
+  },
+  {
+   "t": "GEMI",
+   "n": "Gemini Space Station, Inc.",
+   "pct": 18.35,
+   "price": "$1.58",
+   "vol": "8.12M"
+  },
+  {
+   "t": "CYPH",
+   "n": "Cypherpunk Technologies Inc.",
+   "pct": 17.84,
+   "price": "$16.18",
+   "vol": "1.59M"
   },
   {
    "t": "MOBX",
    "n": "Mobix Labs, Inc.",
-   "pct": 13.96,
-   "price": "$1.27",
+   "pct": 16.67,
+   "price": "$1.30",
    "vol": "5.70M"
+  },
+  {
+   "t": "BDAI",
+   "n": "Biddance AI Systems, Inc.",
+   "pct": 14.52,
+   "price": "$2.76",
+   "vol": "8.52M"
   },
   {
    "t": "CLRO",
    "n": "ClearOne, Inc.",
-   "pct": 11.95,
-   "price": "$4.33",
+   "pct": 13.66,
+   "price": "$4.41",
    "vol": "562K"
   },
   {
    "t": "GRML",
    "n": "Greenland Mines Ltd",
-   "pct": 11.82,
-   "price": "$4.54",
+   "pct": 12.59,
+   "price": "$4.56",
    "vol": "1.81M"
   }
  ]
