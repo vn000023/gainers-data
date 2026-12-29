@@ -163,6 +163,13 @@
    "vol": "6.03M"
   },
   {
+   "t": "CLDI",
+   "n": "Calidi Biotherapeutics, Inc.",
+   "pct": 20.79,
+   "price": "$1.22",
+   "vol": "396K"
+  },
+  {
    "t": "CRML",
    "n": "Critical Metals Corp.",
    "pct": 20.29,
@@ -214,9 +221,9 @@
   {
    "t": "BDAI",
    "n": "Biddance AI Systems, Inc.",
-   "pct": 12.03,
-   "price": "$2.70",
-   "vol": "8.52M"
+   "pct": 14.52,
+   "price": "$2.76",
+   "vol": "8.83M"
   },
   {
    "t": "CLRO",
