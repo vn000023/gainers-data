@@ -9,122 +9,122 @@
    "vol": "104.64M"
   },
   {
+   "t": "NWGL",
+   "n": "CL Workshop Group Limited",
+   "pct": 90.99,
+   "price": "$3.29",
+   "vol": "17.10M"
+  },
+  {
    "t": "CYCU",
    "n": "Cycurion, Inc.",
-   "pct": 88.91,
-   "price": "$1.71",
+   "pct": 75.46,
+   "price": "$1.64",
    "vol": "72.61M"
   },
   {
    "t": "JLHL",
    "n": "Julong Holding Limited",
-   "pct": 58.89,
-   "price": "$17.16",
+   "pct": 55.12,
+   "price": "$17.73",
    "vol": "5.19M"
-  },
-  {
-   "t": "NWGL",
-   "n": "CL Workshop Group Limited",
-   "pct": 42.44,
-   "price": "$2.45",
-   "vol": "17.10M"
   },
   {
    "t": "SMX",
    "n": "SMX (Security Matters) Public Limited Company",
-   "pct": 40.87,
-   "price": "$11.65",
+   "pct": 42.2,
+   "price": "$11.68",
    "vol": "1.11M"
   },
   {
-   "t": "OLOX",
-   "n": "Olenox Industries Inc.",
-   "pct": 32.59,
-   "price": "$0.17",
-   "vol": "170.16M"
-  },
-  {
-   "t": "HSCS",
-   "n": "HeartSciences Inc.",
-   "pct": 31.98,
-   "price": "$2.27",
-   "vol": "1.17M"
+   "t": "INTZ",
+   "n": "Intrusion Inc.",
+   "pct": 38.24,
+   "price": "$0.21",
+   "vol": "6.71M"
   },
   {
    "t": "APWC",
    "n": "Asia Pacific Wire & Cable Corporation Limited",
-   "pct": 29.45,
-   "price": "$1.23",
+   "pct": 30.5,
+   "price": "$1.24",
    "vol": "6.83M"
+  },
+  {
+   "t": "OLOX",
+   "n": "Olenox Industries Inc.",
+   "pct": 30.1,
+   "price": "$0.17",
+   "vol": "170.16M"
+  },
+  {
+   "t": "EIGQ",
+   "n": "EigenQ Inc",
+   "pct": 27.15,
+   "price": "$7.75",
+   "vol": "608K"
+  },
+  {
+   "t": "HSCS",
+   "n": "HeartSciences Inc.",
+   "pct": 26.63,
+   "price": "$2.14",
+   "vol": "1.17M"
   },
   {
    "t": "CYPH",
    "n": "Cypherpunk Technologies Inc.",
-   "pct": 27.35,
-   "price": "$20.44",
+   "pct": 26.31,
+   "price": "$20.26",
    "vol": "2.63M"
   },
   {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 26.41,
-   "price": "$7.85",
+   "pct": 25.81,
+   "price": "$7.80",
    "vol": "9.69M"
-  },
-  {
-   "t": "DWTX",
-   "n": "Dogwood Therapeutics, Inc.",
-   "pct": 26.28,
-   "price": "$0.73",
-   "vol": "660K"
-  },
-  {
-   "t": "FLL",
-   "n": "Full House Resorts, Inc.",
-   "pct": 25.7,
-   "price": "$0.31",
-   "vol": "22.63M"
-  },
-  {
-   "t": "EIGQ",
-   "n": "EigenQ Inc",
-   "pct": 23.44,
-   "price": "$7.72",
-   "vol": "608K"
-  },
-  {
-   "t": "XHG",
-   "n": "XChange TEC.INC",
-   "pct": 20.62,
-   "price": "$0.12",
-   "vol": "109.10M"
-  },
-  {
-   "t": "AUC",
-   "n": "ATIF Holdings Limited",
-   "pct": 20.0,
-   "price": "$2.94",
-   "vol": "2.72M"
   },
   {
    "t": "NWCL",
    "n": "newcleo plc",
-   "pct": 19.84,
-   "price": "$4.41",
+   "pct": 25.78,
+   "price": "$4.61",
    "vol": "549K"
   },
   {
-   "t": "HMR",
-   "n": "Heidmar Maritime Holdings Corp.",
-   "pct": 18.56,
-   "price": "$1.98",
-   "vol": "521K"
+   "t": "FLL",
+   "n": "Full House Resorts, Inc.",
+   "pct": 23.21,
+   "price": "$0.30",
+   "vol": "22.63M"
+  },
+  {
+   "t": "AUC",
+   "n": "ATIF Holdings Limited",
+   "pct": 23.08,
+   "price": "$2.88",
+   "vol": "2.72M"
+  },
+  {
+   "t": "DWTX",
+   "n": "Dogwood Therapeutics, Inc.",
+   "pct": 21.32,
+   "price": "$0.70",
+   "vol": "660K"
+  },
+  {
+   "t": "XHG",
+   "n": "XChange TEC.INC",
+   "pct": 16.55,
+   "price": "$0.12",
+   "vol": "109.10M"
   },
   {
    "t": "ARQQ",
    "n": "Arqit Quantum Inc.",
-   "pct": 16.39,
-   "price": "$22.44",
+   "pct": 15.69,
+   "price": "$22.27",
    "vol": "1.37M"
   },
   {
@@ -135,25 +135,32 @@
    "vol": "1.79M"
   },
   {
+   "t": "HMR",
+   "n": "Heidmar Maritime Holdings Corp.",
+   "pct": 14.97,
+   "price": "$1.92",
+   "vol": "550K"
+  },
+  {
+   "t": "ENRD",
+   "n": "Einride AB (publ)",
+   "pct": 14.18,
+   "price": "$0.91",
+   "vol": "3.48M"
+  },
+  {
    "t": "IVA",
    "n": "Inventiva S.A.",
-   "pct": 14.48,
+   "pct": 13.64,
    "price": "$0.77",
    "vol": "4.18M"
   },
   {
    "t": "NMAD",
    "n": "NOMAD Power Solutions, Inc.",
-   "pct": 13.86,
-   "price": "$3.45",
+   "pct": 12.42,
+   "price": "$3.44",
    "vol": "298K"
-  },
-  {
-   "t": "ENRD",
-   "n": "Einride AB (publ)",
-   "pct": 11.89,
-   "price": "$0.90",
-   "vol": "3.48M"
   }
  ]
 }
