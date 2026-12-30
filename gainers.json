@@ -1,292 +1,75 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "gainers": [
   {
-   "t": "SEED",
-   "n": "Origin Agritech Limited",
-   "pct": 163.68,
-   "price": "$1.07",
-   "vol": "184.73M"
+   "t": "AKAN",
+   "n": "Akanda Corp.",
+   "pct": 80.68,
+   "price": "$1.59",
+   "vol": "38.00M"
   },
   {
-   "t": "WTF",
-   "n": "Waton Financial Limited",
-   "pct": 124.21,
-   "price": "$1.63",
-   "vol": "19.46M"
+   "t": "JLHL",
+   "n": "Julong Holding Limited",
+   "pct": 46.3,
+   "price": "$15.8",
+   "vol": "1.76M"
   },
   {
-   "t": "RMSG",
-   "n": "Real Messenger Corporation",
-   "pct": 99.67,
-   "price": "$0.18",
-   "vol": "619.75M"
-  },
-  {
-   "t": "ENRD",
-   "n": "Einride AB (publ)",
-   "pct": 77.48,
-   "price": "$0.745",
-   "vol": "15.54M"
-  },
-  {
-   "t": "YDDL",
-   "n": "One and one Green Technologies. Inc",
-   "pct": 72.5,
-   "price": "$1.38",
-   "vol": "43.55M"
-  },
-  {
-   "t": "AUC",
-   "n": "ATIF Holdings Limited",
-   "pct": 70.07,
-   "price": "$2.5",
-   "vol": "4.66M"
-  },
-  {
-   "t": "CSAI",
-   "n": "Cloudastructure, Inc.",
-   "pct": 55.81,
-   "price": "$4.02",
-   "vol": "8.25M"
-  },
-  {
-   "t": "BXBL",
-   "n": "Boxabl Inc.",
-   "pct": 55.12,
-   "price": "$0.76",
-   "vol": "2.89M"
-  },
-  {
-   "t": "LNKS",
-   "n": "Linkers Industries Limited",
-   "pct": 53.25,
-   "price": "$0.95",
-   "vol": "718K"
-  },
-  {
-   "t": "SNTI",
-   "n": "Senti Biosciences Holdings, Inc.",
-   "pct": 50.0,
-   "price": "$1.77",
-   "vol": "33.77M"
-  },
-  {
-   "t": "YAAS",
-   "n": "Youxin Technology Ltd",
-   "pct": 43.03,
-   "price": "$5.75",
-   "vol": "279K"
-  },
-  {
-   "t": "OWLS",
-   "n": "Obook Holdings Inc.",
-   "pct": 41.25,
-   "price": "$0.565",
-   "vol": "2.23M"
-  },
-  {
-   "t": "YRD",
-   "n": "Yiren Digital Ltd.",
-   "pct": 36.26,
-   "price": "$0.41",
-   "vol": "13.40M"
-  },
-  {
-   "t": "TAOP",
-   "n": "Taoping Inc.",
-   "pct": 35.76,
-   "price": "$0.273",
-   "vol": "66.61M"
-  },
-  {
-   "t": "VAI",
-   "n": "Valor Energy Inc.",
-   "pct": 34.91,
-   "price": "$3.71",
-   "vol": "1.39M"
-  },
-  {
-   "t": "FOFO",
-   "n": "Hang Feng Technology Innovation Co., Ltd.",
-   "pct": 33.47,
-   "price": "$0.135",
-   "vol": "278.69M"
-  },
-  {
-   "t": "NCT",
-   "n": "Intercont (Cayman) Limited",
-   "pct": 33.19,
-   "price": "$11.22",
-   "vol": "1.03M"
+   "t": "SNSC",
+   "n": "SunScout Holding Limited",
+   "pct": 43.38,
+   "price": "$0.27",
+   "vol": "60.48M"
   },
   {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 32.73,
-   "price": "$6.63",
-   "vol": "12.66M"
+   "pct": 33.17,
+   "price": "$8.27",
+   "vol": "3.26M"
   },
   {
-   "t": "RFL",
-   "n": "Rafael Holdings, Inc.",
-   "pct": 32.48,
-   "price": "$1.55",
-   "vol": "2.48M"
+   "t": "OMSW",
+   "n": "Ohmyswift Limited",
+   "pct": 29.61,
+   "price": "$0.04",
+   "vol": "438.52M"
   },
   {
-   "t": "SUNE",
-   "n": "SUNation Energy Inc.",
-   "pct": 32.07,
-   "price": "$0.885",
-   "vol": "672K"
+   "t": "DFLI",
+   "n": "Dragonfly Energy Holdings Corp.",
+   "pct": 28.77,
+   "price": "$1.88",
+   "vol": "12.39M"
   },
   {
-   "t": "CRMX",
-   "n": "Tradr 2X Long CRML Daily ETF",
-   "pct": 31.41,
-   "price": "$3.64",
-   "vol": "4.55M"
+   "t": "APWC",
+   "n": "Asia Pacific Wire & Cable Corporation Limited",
+   "pct": 19.98,
+   "price": "$1.14",
+   "vol": "2.38M"
   },
   {
-   "t": "WHLR",
-   "n": "Wheeler Real Estate Investment Trust, Inc.",
-   "pct": 31.22,
-   "price": "$0.28",
-   "vol": "19.29M"
+   "t": "OLOX",
+   "n": "Olenox Industries Inc.",
+   "pct": 19.77,
+   "price": "$0.16",
+   "vol": "59.03M"
   },
   {
-   "t": "CNTY",
-   "n": "Century Casinos, Inc.",
-   "pct": 31.14,
-   "price": "$0.599",
-   "vol": "557K"
+   "t": "IVA",
+   "n": "Inventiva S.A.",
+   "pct": 19.06,
+   "price": "$0.81",
+   "vol": "1.29M"
   },
   {
-   "t": "NFE",
-   "n": "New Fortress Energy Inc.",
-   "pct": 30.22,
-   "price": "$7.24",
-   "vol": "1.53M"
-  },
-  {
-   "t": "UP",
-   "n": "Wheels Up Experience Inc.",
-   "pct": 30.14,
-   "price": "$1.9",
-   "vol": "817K"
-  },
-  {
-   "t": "HUHU",
-   "n": "HUHUTECH International Group Inc.",
-   "pct": 29.31,
-   "price": "$0.17",
-   "vol": "51.59M"
-  },
-  {
-   "t": "NWTG",
-   "n": "Newton Golf Company, Inc.",
-   "pct": 27.95,
-   "price": "$0.68",
-   "vol": "376K"
-  },
-  {
-   "t": "POAS",
-   "n": "Phaos Technology Holdings (Cayman) Limited",
-   "pct": 27.36,
-   "price": "$1.00",
-   "vol": "7.57M"
-  },
-  {
-   "t": "SLND",
-   "n": "Southland Holdings, Inc.",
-   "pct": 27.21,
-   "price": "$0.54",
-   "vol": "19.86M"
-  },
-  {
-   "t": "DWTX",
-   "n": "Dogwood Therapeutics, Inc.",
-   "pct": 26.59,
-   "price": "$0.58",
-   "vol": "351K"
-  },
-  {
-   "t": "JEM",
-   "n": "707 Cayman Holdings Limited",
-   "pct": 25.09,
-   "price": "$6.19",
-   "vol": "1.25M"
-  },
-  {
-   "t": "SAGT",
-   "n": "Sagtec Global Limited",
-   "pct": 24.66,
-   "price": "$1.09",
-   "vol": "6.26M"
-  },
-  {
-   "t": "IONL",
-   "n": "GraniteShares 2x Long IONQ Daily ETF",
-   "pct": 22.04,
-   "price": "$6.09",
-   "vol": "3.57M"
-  },
-  {
-   "t": "BODI",
-   "n": "The Beachbody Company, Inc.",
-   "pct": 21.53,
-   "price": "$3.50",
-   "vol": "594K"
-  },
-  {
-   "t": "CLDI",
-   "n": "Calidi Biotherapeutics, Inc.",
-   "pct": 21.29,
-   "price": "$1.23",
-   "vol": "441K"
-  },
-  {
-   "t": "IONX",
-   "n": "Defiance Daily Target 2X Long IONQ ETF",
-   "pct": 20.14,
-   "price": "$10.38",
-   "vol": "6.12M"
-  },
-  {
-   "t": "CRML",
-   "n": "Critical Metals Corp.",
-   "pct": 18.8,
-   "price": "$4.17",
-   "vol": "71.02M"
-  },
-  {
-   "t": "MOBX",
-   "n": "Mobix Labs, Inc.",
-   "pct": 16.67,
-   "price": "$1.29",
-   "vol": "5.70M"
-  },
-  {
-   "t": "JUNS",
-   "n": "Jupiter Neurosciences, Inc.",
-   "pct": 16.6,
-   "price": "$4.37",
-   "vol": "4.15M"
-  },
-  {
-   "t": "BDAI",
-   "n": "Biddance AI Systems, Inc.",
-   "pct": 15.35,
-   "price": "$2.78",
-   "vol": "8.85M"
-  },
-  {
-   "t": "CYPH",
-   "n": "Cypherpunk Technologies Inc.",
-   "pct": 12.81,
-   "price": "$15.49",
-   "vol": "1.59M"
+   "t": "QTEX",
+   "n": "QTREX Quantum Ltd.",
+   "pct": 16.79,
+   "price": "$0.88",
+   "vol": "11.26M"
   }
  ]
 }
