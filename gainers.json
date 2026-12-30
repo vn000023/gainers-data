@@ -4,107 +4,114 @@
   {
    "t": "DFLI",
    "n": "Dragonfly Energy Holdings Corp.",
-   "pct": 215.75,
-   "price": "$4.61",
-   "vol": "95.98M"
-  },
-  {
-   "t": "NWGL",
-   "n": "CL Workshop Group Limited",
-   "pct": 76.45,
-   "price": "$3.04",
-   "vol": "460K"
+   "pct": 200.68,
+   "price": "$4.39",
+   "vol": "104.64M"
   },
   {
    "t": "CYCU",
    "n": "Cycurion, Inc.",
-   "pct": 75.67,
-   "price": "$1.59",
-   "vol": "60.81M"
+   "pct": 88.91,
+   "price": "$1.71",
+   "vol": "72.61M"
   },
   {
    "t": "JLHL",
    "n": "Julong Holding Limited",
-   "pct": 47.41,
-   "price": "$15.92",
-   "vol": "4.85M"
+   "pct": 58.89,
+   "price": "$17.16",
+   "vol": "5.19M"
   },
   {
-   "t": "HSCS",
-   "n": "HeartSciences Inc.",
-   "pct": 34.88,
-   "price": "$2.32",
-   "vol": "820K"
-  },
-  {
-   "t": "OLOX",
-   "n": "Olenox Industries Inc.",
-   "pct": 31.66,
-   "price": "$0.17",
-   "vol": "156.04M"
-  },
-  {
-   "t": "FLL",
-   "n": "Full House Resorts, Inc.",
-   "pct": 31.17,
-   "price": "$0.32",
-   "vol": "4.05M"
-  },
-  {
-   "t": "APWC",
-   "n": "Asia Pacific Wire & Cable Corporation Limited",
-   "pct": 30.51,
-   "price": "$1.24",
-   "vol": "6.56M"
+   "t": "NWGL",
+   "n": "CL Workshop Group Limited",
+   "pct": 42.44,
+   "price": "$2.45",
+   "vol": "17.10M"
   },
   {
    "t": "SMX",
    "n": "SMX (Security Matters) Public Limited Company",
-   "pct": 30.47,
-   "price": "$10.79",
-   "vol": "674K"
+   "pct": 40.87,
+   "price": "$11.65",
+   "vol": "1.11M"
+  },
+  {
+   "t": "OLOX",
+   "n": "Olenox Industries Inc.",
+   "pct": 32.59,
+   "price": "$0.17",
+   "vol": "170.16M"
+  },
+  {
+   "t": "HSCS",
+   "n": "HeartSciences Inc.",
+   "pct": 31.98,
+   "price": "$2.27",
+   "vol": "1.17M"
+  },
+  {
+   "t": "APWC",
+   "n": "Asia Pacific Wire & Cable Corporation Limited",
+   "pct": 29.45,
+   "price": "$1.23",
+   "vol": "6.83M"
   },
   {
    "t": "CYPH",
    "n": "Cypherpunk Technologies Inc.",
-   "pct": 25.89,
-   "price": "$20.21",
-   "vol": "2.43M"
-  },
-  {
-   "t": "DWTX",
-   "n": "Dogwood Therapeutics, Inc.",
-   "pct": 23.53,
-   "price": "$0.71",
-   "vol": "516K"
-  },
-  {
-   "t": "EIGQ",
-   "n": "EigenQ Inc",
-   "pct": 23.2,
-   "price": "$7.70",
-   "vol": "583K"
+   "pct": 27.35,
+   "price": "$20.44",
+   "vol": "2.63M"
   },
   {
    "t": "SGLY",
    "n": "Compower Ltd.",
-   "pct": 22.71,
-   "price": "$7.62",
-   "vol": "9.32M"
+   "pct": 26.41,
+   "price": "$7.85",
+   "vol": "9.69M"
   },
   {
-   "t": "AUC",
-   "n": "ATIF Holdings Limited",
-   "pct": 20.94,
-   "price": "$2.83",
-   "vol": "2.49M"
+   "t": "DWTX",
+   "n": "Dogwood Therapeutics, Inc.",
+   "pct": 26.28,
+   "price": "$0.73",
+   "vol": "660K"
+  },
+  {
+   "t": "FLL",
+   "n": "Full House Resorts, Inc.",
+   "pct": 25.7,
+   "price": "$0.31",
+   "vol": "22.63M"
+  },
+  {
+   "t": "EIGQ",
+   "n": "EigenQ Inc",
+   "pct": 23.44,
+   "price": "$7.72",
+   "vol": "608K"
   },
   {
    "t": "XHG",
    "n": "XChange TEC.INC",
-   "pct": 18.97,
+   "pct": 20.62,
    "price": "$0.12",
-   "vol": "106.59M"
+   "vol": "109.10M"
+  },
+  {
+   "t": "AUC",
+   "n": "ATIF Holdings Limited",
+   "pct": 20.0,
+   "price": "$2.94",
+   "vol": "2.72M"
+  },
+  {
+   "t": "NWCL",
+   "n": "newcleo plc",
+   "pct": 19.84,
+   "price": "$4.41",
+   "vol": "549K"
   },
   {
    "t": "HMR",
@@ -114,53 +121,39 @@
    "vol": "521K"
   },
   {
-   "t": "NWCL",
-   "n": "newcleo plc",
-   "pct": 18.14,
-   "price": "$4.33",
-   "vol": "382K"
-  },
-  {
    "t": "ARQQ",
    "n": "Arqit Quantum Inc.",
-   "pct": 16.21,
-   "price": "$22.37",
-   "vol": "1.05M"
-  },
-  {
-   "t": "IVA",
-   "n": "Inventiva S.A.",
-   "pct": 15.47,
-   "price": "$0.78",
-   "vol": "2.45M"
-  },
-  {
-   "t": "NMAD",
-   "n": "NOMAD Power Solutions, Inc.",
-   "pct": 15.03,
-   "price": "$3.52",
-   "vol": "292K"
+   "pct": 16.39,
+   "price": "$22.44",
+   "vol": "1.37M"
   },
   {
    "t": "WTF",
    "n": "Waton Financial Limited",
-   "pct": 12.27,
+   "pct": 15.09,
    "price": "$1.83",
-   "vol": "1.71M"
+   "vol": "1.79M"
   },
   {
-   "t": "VRXA",
-   "n": "Veraxa Biotech AG",
-   "pct": 11.68,
-   "price": "$1.53",
-   "vol": "251K"
+   "t": "IVA",
+   "n": "Inventiva S.A.",
+   "pct": 14.48,
+   "price": "$0.77",
+   "vol": "4.18M"
+  },
+  {
+   "t": "NMAD",
+   "n": "NOMAD Power Solutions, Inc.",
+   "pct": 13.86,
+   "price": "$3.45",
+   "vol": "298K"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 11.34,
-   "price": "$0.89",
-   "vol": "2.53M"
+   "pct": 11.89,
+   "price": "$0.90",
+   "vol": "3.48M"
   }
  ]
 }
