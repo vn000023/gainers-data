@@ -4,120 +4,113 @@
   {
    "t": "DFLI",
    "n": "Dragonfly Energy Holdings Corp.",
-   "pct": 212.33,
-   "price": "$4.56",
+   "pct": 198.62,
+   "price": "$4.36",
    "vol": "78.94M"
   },
   {
    "t": "CYCU",
    "n": "Cycurion, Inc.",
-   "pct": 87.79,
-   "price": "$1.70",
+   "pct": 94.42,
+   "price": "$1.76",
    "vol": "21.08M"
-  },
-  {
-   "t": "JLHL",
-   "n": "Julong Holding Limited",
-   "pct": 48.24,
-   "price": "$16.01",
-   "vol": "4.02M"
   },
   {
    "t": "OLOX",
    "n": "Olenox Industries Inc.",
-   "pct": 45.1,
+   "pct": 45.87,
    "price": "$0.19",
    "vol": "119.39M"
   },
   {
-   "t": "AUC",
-   "n": "ATIF Holdings Limited",
-   "pct": 42.04,
-   "price": "$3.48",
-   "vol": "1.59M"
-  },
-  {
-   "t": "EIGQ",
-   "n": "EigenQ Inc",
-   "pct": 27.07,
-   "price": "$7.75",
-   "vol": "552K"
-  },
-  {
-   "t": "CYPH",
-   "n": "Cypherpunk Technologies Inc.",
-   "pct": 26.82,
-   "price": "$20.36",
-   "vol": "2.07M"
-  },
-  {
-   "t": "SGLY",
-   "n": "Compower Ltd.",
-   "pct": 24.84,
-   "price": "$7.74",
-   "vol": "8.35M"
+   "t": "JLHL",
+   "n": "Julong Holding Limited",
+   "pct": 41.3,
+   "price": "$15.26",
+   "vol": "4.02M"
   },
   {
    "t": "HSCS",
    "n": "HeartSciences Inc.",
-   "pct": 24.42,
-   "price": "$2.14",
+   "pct": 30.23,
+   "price": "$2.24",
    "vol": "343K"
+  },
+  {
+   "t": "CYPH",
+   "n": "Cypherpunk Technologies Inc.",
+   "pct": 27.45,
+   "price": "$20.46",
+   "vol": "2.07M"
+  },
+  {
+   "t": "EIGQ",
+   "n": "EigenQ Inc",
+   "pct": 24.56,
+   "price": "$7.79",
+   "vol": "552K"
   },
   {
    "t": "APWC",
    "n": "Asia Pacific Wire & Cable Corporation Limited",
-   "pct": 24.12,
+   "pct": 24.21,
    "price": "$1.18",
    "vol": "6.20M"
   },
   {
-   "t": "ARQQ",
-   "n": "Arqit Quantum Inc.",
-   "pct": 19.7,
-   "price": "$23.06",
-   "vol": "1.05M"
+   "t": "FLL",
+   "n": "Full House Resorts, Inc.",
+   "pct": 23.23,
+   "price": "$0.30",
+   "vol": "2.54M"
   },
   {
    "t": "ENRD",
    "n": "Einride AB (publ)",
-   "pct": 19.47,
-   "price": "$0.95",
+   "pct": 21.24,
+   "price": "$0.97",
    "vol": "2.53M"
   },
   {
-   "t": "NWCL",
-   "n": "newcleo plc",
-   "pct": 17.05,
-   "price": "$4.29",
-   "vol": "382K"
+   "t": "AUC",
+   "n": "ATIF Holdings Limited",
+   "pct": 21.22,
+   "price": "$2.97",
+   "vol": "1.59M"
   },
   {
-   "t": "AKAN",
-   "n": "Akanda Corp.",
-   "pct": 16.96,
-   "price": "$1.04",
-   "vol": "68.04M"
-  },
-  {
-   "t": "CHSN",
-   "n": "Chanson International Holding",
-   "pct": 16.71,
-   "price": "$3.14",
-   "vol": "2.05M"
+   "t": "SGLY",
+   "n": "Compower Ltd.",
+   "pct": 19.81,
+   "price": "$7.44",
+   "vol": "8.35M"
   },
   {
    "t": "XHG",
    "n": "XChange TEC.INC",
-   "pct": 16.15,
+   "pct": 18.97,
    "price": "$0.12",
    "vol": "104.09M"
   },
   {
+   "t": "ARQQ",
+   "n": "Arqit Quantum Inc.",
+   "pct": 18.43,
+   "price": "$22.82",
+   "vol": "1.05M"
+  },
+  {
+   "t": "NWCL",
+   "n": "newcleo plc",
+   "pct": 15.14,
+   "price": "$4.22",
+   "vol": "382K"
+  },
+  {
    "t": "IVA",
    "n": "Inventiva S.A.",
-   "pct": 12.86,
-   "price": "$0.76",
+   "pct": 13.56,
+   "price": "$0.77",
    "vol": "2.45M"
   },
   {
