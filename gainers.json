@@ -1,1 +1,166 @@
-{"date":"2026-12-31","gainers":[{"n":"Meiwu Technology Co Ltd","pct":459.35,"price":"$3.44","t":"WNW","vol":"47.7M"},{"n":"Aptevo Therapeutics Inc.","pct":131.27,"price":"$3.18","t":"APVO","vol":"20.7M"},{"n":"Idaho Copper Corporation","pct":114.29,"price":"$1.44","t":"COPR","vol":"44.6M"},{"n":"Pop Culture Group Co., Ltd","pct":74.53,"price":"$2.81","t":"CPOP","vol":"506K"},{"n":"Jinxin Technology Holding Company","pct":74.5,"price":"$0.78","t":"NAMI","vol":"67.0M"},{"n":"Vivakor Inc","pct":71.37,"price":"$0.99","t":"VIVK","vol":"94.3M"},{"n":"Yimutian Inc.","pct":48.28,"price":"$1.05","t":"YMT","vol":"12.0M"},{"n":"Julong Holding Limited","pct":44.12,"price":"$27.70","t":"JLHL","vol":"1.0M"},{"n":"Oxbridge Re Holdings Limited","pct":40.04,"price":"$0.75","t":"OXBR","vol":"5.8M"},{"n":"Waton Financial Limited","pct":37.61,"price":"$3.00","t":"WTF","vol":"1.9M"},{"n":"Phaos Technology Holdings (Cayman) Limited","pct":30.84,"price":"$1.40","t":"POAS","vol":"9.6M"},{"n":"IM Cannabis Corp.","pct":29.57,"price":"$0.28","t":"IMCC","vol":"13.7M"},{"n":"707 Cayman Holdings Ltd","pct":26.85,"price":"$4.37","t":"JEM","vol":"6.3M"},{"n":"Trekor Metals Limited","pct":24.44,"price":"$7.21","t":"TGB","vol":"10.8M"},{"n":"Dragonfly Energy Holdings Corp.","pct":21.78,"price":"$4.87","t":"DFLI","vol":"22.8M"},{"n":"Ton Strategy Co","pct":19.03,"price":"$1.60","t":"TONX","vol":"11.3M"},{"n":"Indonesia Energy Corporation Limited","pct":16.56,"price":"$1.83","t":"INDO","vol":"436K"},{"n":"Lichen International Ltd","pct":16.22,"price":"$1.29","t":"LICN","vol":"6.1M"},{"n":"Intelligent Bio Solutions Inc.","pct":15.95,"price":"$1.89","t":"INBS","vol":"2.3M"},{"n":"Ivanhoe Electric Inc.","pct":15.89,"price":"$6.13","t":"IE","vol":"780K"},{"n":"Lixiang Education Holding Co., Ltd.","pct":15.85,"price":"$1.06","t":"LXEH","vol":"328K"},{"n":"Sky Quarry Inc.","pct":12.08,"price":"$0.79","t":"SKYQ","vol":"576K"},{"n":"IN8bio, Inc.","pct":11.85,"price":"$0.19","t":"INAB","vol":"52.7M"}]}
+{
+ "date": "2026-12-31",
+ "gainers": [
+  {
+   "t": "WNW",
+   "n": "Meiwu Technology Company Limited",
+   "pct": 362.1,
+   "price": "$2.81",
+   "vol": "51.9M"
+  },
+  {
+   "t": "COPR",
+   "n": "Idaho Copper Corporation",
+   "pct": 128.76,
+   "price": "$1.40",
+   "vol": "79.5M"
+  },
+  {
+   "t": "CPOP",
+   "n": "Pop Culture Group Co., Ltd",
+   "pct": 108.05,
+   "price": "$3.58",
+   "vol": "3.4M"
+  },
+  {
+   "t": "APVO",
+   "n": "Aptevo Therapeutics Inc.",
+   "pct": 89.96,
+   "price": "$2.65",
+   "vol": "25.7M"
+  },
+  {
+   "t": "VIVK",
+   "n": "Vivakor, Inc.",
+   "pct": 86.05,
+   "price": "$1.04",
+   "vol": "102.3M"
+  },
+  {
+   "t": "NAMI",
+   "n": "Jinxin Technology Holding Company",
+   "pct": 65.62,
+   "price": "$0.77",
+   "vol": "69.6M"
+  },
+  {
+   "t": "JLHL",
+   "n": "Julong Holding Limited",
+   "pct": 53.45,
+   "price": "$29.34",
+   "vol": "1.6M"
+  },
+  {
+   "t": "POAS",
+   "n": "Phaos Technology Holdings (Cayman) Limited",
+   "pct": 42.23,
+   "price": "$1.47",
+   "vol": "10.1M"
+  },
+  {
+   "t": "WTF",
+   "n": "Waton Financial Limited",
+   "pct": 38.46,
+   "price": "$3.06",
+   "vol": "2.5M"
+  },
+  {
+   "t": "YMT",
+   "n": "Yimutian Inc.",
+   "pct": 34.25,
+   "price": "$0.98",
+   "vol": "13.4M"
+  },
+  {
+   "t": "IMCC",
+   "n": "IM Cannabis Corp.",
+   "pct": 33.49,
+   "price": "$0.29",
+   "vol": "17.0M"
+  },
+  {
+   "t": "JEM",
+   "n": "707 Cayman Holdings Limited",
+   "pct": 31.85,
+   "price": "$4.43",
+   "vol": "6.6M"
+  },
+  {
+   "t": "OXBR",
+   "n": "Oxbridge Re Holdings Limited",
+   "pct": 29.74,
+   "price": "$0.70",
+   "vol": "14.8M"
+  },
+  {
+   "t": "INBS",
+   "n": "Intelligent Bio Solutions Inc.",
+   "pct": 24.84,
+   "price": "$1.96",
+   "vol": "4.8M"
+  },
+  {
+   "t": "TGB",
+   "n": "Trekor Metals Limited",
+   "pct": 24.09,
+   "price": "$7.19",
+   "vol": "13.3M"
+  },
+  {
+   "t": "LICN",
+   "n": "Lichen International Limited",
+   "pct": 24.06,
+   "price": "$1.32",
+   "vol": "7.2M"
+  },
+  {
+   "t": "TONX",
+   "n": "TON Strategy Company",
+   "pct": 20.59,
+   "price": "$1.64",
+   "vol": "11.3M"
+  },
+  {
+   "t": "DFLI",
+   "n": "Dragonfly Energy Holdings Corp.",
+   "pct": 20.0,
+   "price": "$4.80",
+   "vol": "25.1M"
+  },
+  {
+   "t": "IE",
+   "n": "Ivanhoe Electric Inc.",
+   "pct": 18.37,
+   "price": "$6.25",
+   "vol": "3.2M"
+  },
+  {
+   "t": "INDO",
+   "n": "Indonesia Energy Corporation Limited",
+   "pct": 17.2,
+   "price": "$1.84",
+   "vol": "436K"
+  },
+  {
+   "t": "LXEH",
+   "n": "Lixiang Education Holding Co., Ltd.",
+   "pct": 15.85,
+   "price": "$1.06",
+   "vol": "328K"
+  },
+  {
+   "t": "SKYQ",
+   "n": "Sky Quarry Inc.",
+   "pct": 12.08,
+   "price": "$0.79",
+   "vol": "576K"
+  },
+  {
+   "t": "INAB",
+   "n": "IN8bio, Inc.",
+   "pct": 11.62,
+   "price": "$0.19",
+   "vol": "52.7M"
+  }
+ ]
+}
