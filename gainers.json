@@ -1,33 +1,208 @@
 {
  "date": "2026-12-31",
  "gainers": [
-  {"t": "WNW", "n": "Meiwu Technology Company Limited", "pct": 723.88, "price": "$5.01", "vol": "65.2M"},
-  {"t": "COPR", "n": "Idaho Copper Corporation", "pct": 153.27, "price": "$1.55", "vol": "131.0M"},
-  {"t": "APVO", "n": "Aptevo Therapeutics Inc.", "pct": 90.68, "price": "$2.66", "vol": "35.1M"},
-  {"t": "JEM", "n": "707 Cayman Holdings Limited", "pct": 85.42, "price": "$6.23", "vol": "17.2M"},
-  {"t": "VIVK", "n": "Vivakor, Inc.", "pct": 78.12, "price": "$1.00", "vol": "124.6M"},
-  {"t": "CPOP", "n": "Pop Culture Group Co., Ltd", "pct": 70.35, "price": "$2.93", "vol": "22.6M"},
-  {"t": "NAMI", "n": "Jinxin Technology Holding Company", "pct": 68.67, "price": "$0.78", "vol": "79.5M"},
-  {"t": "WFF", "n": "WF Holding Limited", "pct": 50.66, "price": "$0.66", "vol": "34.7M"},
-  {"t": "TONX", "n": "TON Strategy Company", "pct": 38.97, "price": "$1.89", "vol": "15.6M"},
-  {"t": "WTF", "n": "Waton Financial Limited", "pct": 38.01, "price": "$3.05", "vol": "5.3M"},
-  {"t": "INTZ", "n": "Intrusion Inc.", "pct": 33.97, "price": "$0.35", "vol": "15.3M"},
-  {"t": "POAS", "n": "Phaos Technology Holdings (Cayman) Limited", "pct": 33.01, "price": "$1.37", "vol": "12.4M"},
-  {"t": "YMT", "n": "Yimutian Inc.", "pct": 32.19, "price": "$0.97", "vol": "23.6M"},
-  {"t": "DFLI", "n": "Dragonfly Energy Holdings Corp.", "pct": 29.5, "price": "$5.18", "vol": "33.2M"},
-  {"t": "CDTG", "n": "CDT Environmental Technology Investment Holdings Limited", "pct": 29.42, "price": "$0.85", "vol": "7.0M"},
-  {"t": "AUST", "n": "Austin Gold Corp.", "pct": 27.64, "price": "$0.66", "vol": "1.8M"},
-  {"t": "LXEH", "n": "Lixiang Education Holding Co., Ltd.", "pct": 25.47, "price": "$1.18", "vol": "1.0M"},
-  {"t": "TGB", "n": "Trekor Metals Limited", "pct": 25.39, "price": "$7.26", "vol": "15.7M"},
-  {"t": "LICN", "n": "Lichen International Limited", "pct": 23.49, "price": "$1.31", "vol": "7.9M"},
-  {"t": "BTOC", "n": "Armlogi Holding Corp.", "pct": 20.53, "price": "$1.82", "vol": "411K"},
-  {"t": "OXBR", "n": "Oxbridge Re Holdings Limited", "pct": 20.45, "price": "$0.69", "vol": "17.0M"},
-  {"t": "MGRX", "n": "Mangoceuticals, Inc.", "pct": 19.08, "price": "$0.29", "vol": "6.2M"},
-  {"t": "IE", "n": "Ivanhoe Electric Inc.", "pct": 17.41, "price": "$6.21", "vol": "3.6M"},
-  {"t": "INDO", "n": "Indonesia Energy Corporation Limited", "pct": 17.2, "price": "$1.84", "vol": "436K"},
-  {"t": "NEGG", "n": "Newegg Commerce, Inc.", "pct": 16.5, "price": "$10.13", "vol": "290K"},
-  {"t": "IMCC", "n": "IM Cannabis Corp.", "pct": 16.38, "price": "$0.25", "vol": "19.2M"},
-  {"t": "ORKT", "n": "Orangekloud Technology Inc.", "pct": 15.34, "price": "$0.93", "vol": "5.6M"},
-  {"t": "INBS", "n": "Intelligent Bio Solutions Inc.", "pct": 14.11, "price": "$1.86", "vol": "4.8M"}
+  {
+   "t": "WNW",
+   "n": "Meiwu Technology Company Limited",
+   "pct": 671.25,
+   "price": "$4.69",
+   "vol": "65.6M"
+  },
+  {
+   "t": "COPR",
+   "n": "Idaho Copper Corporation",
+   "pct": 158.17,
+   "price": "$1.58",
+   "vol": "132.7M"
+  },
+  {
+   "t": "APVO",
+   "n": "Aptevo Therapeutics Inc.",
+   "pct": 92.83,
+   "price": "$2.69",
+   "vol": "35.3M"
+  },
+  {
+   "t": "CPOP",
+   "n": "Pop Culture Group Co., Ltd",
+   "pct": 83.72,
+   "price": "$3.16",
+   "vol": "22.8M"
+  },
+  {
+   "t": "VIVK",
+   "n": "Vivakor, Inc.",
+   "pct": 82.47,
+   "price": "$1.02",
+   "vol": "125.1M"
+  },
+  {
+   "t": "JEM",
+   "n": "707 Cayman Holdings Limited",
+   "pct": 75.89,
+   "price": "$5.91",
+   "vol": "17.4M"
+  },
+  {
+   "t": "NAMI",
+   "n": "Jinxin Technology Holding Company",
+   "pct": 67.41,
+   "price": "$0.78",
+   "vol": "79.9M"
+  },
+  {
+   "t": "DAIC",
+   "n": "CID HoldCo, Inc.",
+   "pct": 61.86,
+   "price": "$0.23",
+   "vol": "13.0M"
+  },
+  {
+   "t": "WFF",
+   "n": "WF Holding Limited",
+   "pct": 41.32,
+   "price": "$0.62",
+   "vol": "37.4M"
+  },
+  {
+   "t": "TONX",
+   "n": "TON Strategy Company",
+   "pct": 38.6,
+   "price": "$1.89",
+   "vol": "15.7M"
+  },
+  {
+   "t": "WTF",
+   "n": "Waton Financial Limited",
+   "pct": 38.01,
+   "price": "$3.05",
+   "vol": "5.3M"
+  },
+  {
+   "t": "CDTG",
+   "n": "CDT Environmental Technology Investment Holdings Limited",
+   "pct": 37.05,
+   "price": "$0.90",
+   "vol": "7.0M"
+  },
+  {
+   "t": "POAS",
+   "n": "Phaos Technology Holdings (Cayman) Limited",
+   "pct": 34.95,
+   "price": "$1.39",
+   "vol": "12.4M"
+  },
+  {
+   "t": "INTZ",
+   "n": "Intrusion Inc.",
+   "pct": 34.27,
+   "price": "$0.35",
+   "vol": "16.1M"
+  },
+  {
+   "t": "LXEH",
+   "n": "Lixiang Education Holding Co., Ltd.",
+   "pct": 31.34,
+   "price": "$1.23",
+   "vol": "1.0M"
+  },
+  {
+   "t": "YMT",
+   "n": "Yimutian Inc.",
+   "pct": 30.1,
+   "price": "$0.95",
+   "vol": "23.6M"
+  },
+  {
+   "t": "DFLI",
+   "n": "Dragonfly Energy Holdings Corp.",
+   "pct": 28.5,
+   "price": "$5.14",
+   "vol": "33.5M"
+  },
+  {
+   "t": "AUST",
+   "n": "Austin Gold Corp.",
+   "pct": 26.05,
+   "price": "$0.63",
+   "vol": "1.8M"
+  },
+  {
+   "t": "LICN",
+   "n": "Lichen International Limited",
+   "pct": 25.94,
+   "price": "$1.34",
+   "vol": "8.1M"
+  },
+  {
+   "t": "TGB",
+   "n": "Trekor Metals Limited",
+   "pct": 23.92,
+   "price": "$7.18",
+   "vol": "15.7M"
+  },
+  {
+   "t": "MGRX",
+   "n": "Mangoceuticals, Inc.",
+   "pct": 20.96,
+   "price": "$0.30",
+   "vol": "6.2M"
+  },
+  {
+   "t": "BTOC",
+   "n": "Armlogi Holding Corp.",
+   "pct": 20.53,
+   "price": "$1.82",
+   "vol": "411K"
+  },
+  {
+   "t": "OXBR",
+   "n": "Oxbridge Re Holdings Limited",
+   "pct": 20.45,
+   "price": "$0.69",
+   "vol": "17.0M"
+  },
+  {
+   "t": "INDO",
+   "n": "Indonesia Energy Corporation Limited",
+   "pct": 17.52,
+   "price": "$1.85",
+   "vol": "436K"
+  },
+  {
+   "t": "IE",
+   "n": "Ivanhoe Electric Inc.",
+   "pct": 16.56,
+   "price": "$6.16",
+   "vol": "3.6M"
+  },
+  {
+   "t": "NEGG",
+   "n": "Newegg Commerce, Inc.",
+   "pct": 16.5,
+   "price": "$10.13",
+   "vol": "290K"
+  },
+  {
+   "t": "IMCC",
+   "n": "IM Cannabis Corp.",
+   "pct": 16.43,
+   "price": "$0.25",
+   "vol": "19.2M"
+  },
+  {
+   "t": "ORKT",
+   "n": "Orangekloud Technology Inc.",
+   "pct": 15.34,
+   "price": "$0.93",
+   "vol": "5.6M"
+  },
+  {
+   "t": "INBS",
+   "n": "Intelligent Bio Solutions Inc.",
+   "pct": 12.88,
+   "price": "$1.84",
+   "vol": "4.8M"
+  }
  ]
 }
